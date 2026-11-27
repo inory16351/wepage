@@ -8,7 +8,8 @@
     "start": "node server.js",
     "steam": "node tools/steam-playtime.js",
     "docs": "node tools/portfolio-scan.js",
-    "bake": "node tools/steam-playtime.js && node tools/portfolio-scan.js"
+    "bake": "node tools/steam-playtime.js && node tools/portfolio-scan.js",
+    "single": "python tools/build_single.py"
   },
   "keywords": [],
   "author": "",

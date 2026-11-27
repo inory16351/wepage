@@ -225,7 +225,7 @@
            3. 홈: 빌보드 + 가로 스크롤 줄(Row)
         ============================================================= */
         .billboard { position: relative; min-height: 680px; overflow: hidden; }
-        .billboard-bg { position: absolute; inset: 0; background: url('assets/art/home_named.jpg') center / cover no-repeat; transform: scale(1.04); animation: kenburns 24s ease-in-out infinite alternate; }
+        .billboard-bg { position: absolute; inset: 0; background: url('assets/art/home.jpg') center / cover no-repeat; transform: scale(1.04); animation: kenburns 24s ease-in-out infinite alternate; }
         @keyframes kenburns { from { transform: scale(1.04) translate(0,0); } to { transform: scale(1.12) translate(-1.5%, -1%); } }
         .billboard-vignette {
             position: absolute;
@@ -282,6 +282,44 @@
             font-size: 12px;
             color: #ddd;
         }
+        /* 얼굴 아래 이름표: 배경 사진에 합성하지 않고 선명한 HTML 레이어로 띄움 */
+        .bb-nameplate-layer { position: absolute; inset: 0; z-index: 3; container-type: size; pointer-events: none; }
+        .bb-nameplate {
+            position: absolute;
+            z-index: 3;
+            /* 배경(cover, 1672x941)에서 가슴 위치(가로 71.5%, 세로 68%)를 따라감 */
+            left: calc(50% + 21.5 * max(1cqw, 1.777cqh));
+            top: calc(50% + 18 * max(1cqh, .5627cqw));
+            transform: translateX(-50%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+            pointer-events: none;
+            animation: nameplateIn .6s .3s ease-out both;
+        }
+        @keyframes nameplateIn { from { opacity: 0; transform: translate(-50%, 18px); } to { opacity: 1; transform: translate(-50%, 0); } }
+        .bb-nameplate-tag {
+            background: var(--nf-red);
+            color: #fff;
+            font: 800 13px var(--font-display);
+            letter-spacing: .22em;
+            padding: 6px 14px 6px 16px;
+            box-shadow: 0 6px 20px rgba(0,0,0,.55);
+        }
+        .bb-nameplate-tag b { font-weight: 900; letter-spacing: .04em; margin-right: 10px; }
+        .bb-nameplate-name {
+            background: rgba(10,10,10,.82);
+            color: #fff;
+            font-size: clamp(30px, 2.8vw, 44px);
+            font-weight: 900;
+            letter-spacing: .02em;
+            line-height: 1;
+            padding: 10px 26px 12px;
+            border: 1px solid rgba(255,255,255,.18);
+            border-bottom: 3px solid var(--nf-red);
+            box-shadow: 0 10px 30px rgba(0,0,0,.6);
+        }
         @media (max-width: 1100px) { #homeBillboard { padding-top: 156px; } }
         @media (max-width: 700px) {
             #homeBillboard { grid-template-columns: minmax(0, 1fr); min-height: 0; padding: 300px var(--gutter) 108px; }
@@ -292,6 +330,9 @@
             .billboard-content .series-mark { margin-bottom: 14px; }
             .billboard-rating { display: none; }
             .billboard-bg { background-position: 62% center; }
+            .bb-nameplate { left: var(--gutter); top: 206px; transform: none; align-items: flex-start; animation: none; }
+            .bb-nameplate-tag { font-size: 11px; padding: 5px 10px 5px 12px; }
+            .bb-nameplate-name { font-size: 26px; padding: 8px 18px 10px; }
         }
 
         .rows-wrap { position: relative; z-index: 3; margin-top: -54px; padding-bottom: 72px; }
@@ -1180,7 +1221,7 @@
         .stage-3-wrap { max-width: 1200px; width: 100%; padding: 0 28px; text-align: center; z-index: 2; }
         .stage-3-title { font-size: 32px; font-weight: 800; margin-bottom: 6px; }
         .stage-3-desc { color: var(--color-ash-gray); font-size: 14px; margin-bottom: 22px; }
-        .career-activity-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; text-align: left; }
+        .career-activity-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; text-align: left; }
         .career-activity-card { min-width: 0; overflow: hidden; display: flex; flex-direction: column; min-height: 320px; background: rgba(15,17,23,.9); border: 1px solid rgba(229,9,20,.25); border-radius: 16px; box-shadow: 0 14px 34px rgba(0,0,0,.25); }
         .career-activity-card.cyan { border-color: rgba(126,200,227,.28); }
         .career-activity-media { height: 126px; flex: 0 0 126px; background: #11131a; border-bottom: 1px solid var(--color-graphite-hairline); }
@@ -1199,11 +1240,10 @@
         .career-activity-card:nth-child(2) { animation-delay: .38s; }
         .career-activity-card:nth-child(3) { animation-delay: .58s; }
         .career-activity-card:nth-child(4) { animation-delay: .78s; }
-        /* 분류 순서: LAST SANCTUARY · 슬기로운 재배생활 · 데블다이스 · 제임스텍 */
+        /* 분류 순서: LAST SANCTUARY · 데블다이스 · 제임스텍 */
         .career-activity-card:nth-child(3) { order: 1; }
-        .career-activity-card:nth-child(4) { order: 2; }
-        .career-activity-card:nth-child(1) { order: 3; }
-        .career-activity-card:nth-child(2) { order: 4; }
+        .career-activity-card:nth-child(1) { order: 2; }
+        .career-activity-card:nth-child(2) { order: 3; }
         @media (max-width: 1050px) { .career-activity-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
         @media (max-width: 560px) { .career-activity-grid { grid-template-columns: 1fr; } .stage-3-wrap { padding: 0 18px; } .stage-3-title { font-size: 26px; } }
 
@@ -1519,9 +1559,10 @@
 
         /* 포트폴리오: 프로젝트 폴더 단위 정리 */
         .doc-poster.proj-lastsanctuary { --poster-bg: linear-gradient(165deg, #3b0a10 0%, #150507 60%, #050505 100%); }
-        .doc-poster.proj-smartfarm { --poster-bg: linear-gradient(165deg, #1f4a24 0%, #0d1f10 60%, #050805 100%); }
         .doc-poster.proj-nkk { --poster-bg: linear-gradient(165deg, #5a3a1c 0%, #1f140a 60%, #070504 100%); }
-        .doc-poster.proj-ratknight { --poster-bg: linear-gradient(165deg, #2a2f5c 0%, #10122a 60%, #05050c 100%); }
+        .doc-poster.proj-ratquixote { --poster-bg: linear-gradient(165deg, #2a2f5c 0%, #10122a 60%, #05050c 100%); }
+        .doc-poster.proj-cattang { --poster-bg: linear-gradient(165deg, #6b2a14 0%, #2a0f12 60%, #0a0506 100%); }
+        .doc-poster.proj-alone { --poster-bg: linear-gradient(165deg, #5a2e24 0%, #22120e 60%, #080505 100%); }
         .doc-poster.proj-ratpirate { --poster-bg: linear-gradient(165deg, #12507a 0%, #08263b 60%, #030a10 100%); }
         .doc-poster.proj-ratwar { --poster-bg: linear-gradient(165deg, #4a4a2a 0%, #1c1c10 60%, #070705 100%); }
         .doc-poster.proj-career { --poster-bg: linear-gradient(165deg, #3a3a3a 0%, #161616 60%, #070707 100%); }
@@ -1595,7 +1636,8 @@
         .pd-start-label { position: absolute; left: 0; right: 0; bottom: 18px; text-align: center; font: 800 16px var(--font-display, inherit); color: #fff; text-shadow: 0 2px 10px #000; }
         .pd-player { position: absolute; inset: 0; background: #000; }
         .pd-player[hidden] { display: none; }
-        .pd-player iframe { width: 100%; height: 100%; border: 0; display: block; background: #000; }
+        .pd-player iframe, .pd-player video { width: 100%; height: 100%; border: 0; display: block; background: #000; }
+        .pd-player iframe[hidden], .pd-player video[hidden] { display: none; }
         .pd-stage:fullscreen { border-radius: 0; }
         .pd-player-bar { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; padding: 12px 0 0; font-size: 12.5px; }
         .pd-player-hint { flex: 1; min-width: 0; color: #bdbdbd; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -1803,6 +1845,12 @@
         <div class="billboard" id="homeBillboard">
             <div class="billboard-bg"></div>
             <div class="billboard-vignette"></div>
+            <div class="bb-nameplate-layer" aria-hidden="true">
+                <div class="bb-nameplate">
+                    <div class="bb-nameplate-tag"><b>기획자</b>GAME DESIGNER</div>
+                    <div class="bb-nameplate-name">정승운</div>
+                </div>
+            </div>
             <div class="billboard-content">
                 <div class="series-mark"><b>S</b>PORTFOLIO SERIES</div>
                 <div class="billboard-sub">Game System &amp; Economy Designer</div>
@@ -1810,7 +1858,7 @@
                 <!-- 인적사항: 연락처 + 활동 수치 -->
                 <div class="bb-profile">
                     <div class="bb-stats">
-                        <div class="bb-stat"><b id="bbStatGames">6</b><span>게임 프로젝트</span></div>
+                        <div class="bb-stat"><b id="bbStatGames">7</b><span>게임 프로젝트</span></div>
                         <div class="bb-stat"><b>9</b><span>참여 영화</span></div>
                         <div class="bb-stat"><b>2</b><span>영화제 운영</span></div>
                     </div>
@@ -1835,6 +1883,10 @@
                 <div class="row-viewport">
                     <button class="row-arrow left" onclick="scrollRow(this,-1)" aria-label="이전">‹</button>
                     <div class="row-track">
+                        <article class="nf-card nf-landscape" onclick="openProjectDetail('cattang')">
+                            <div class="card-media"><img src="assets/projects/cattang.jpg" alt="11:59" loading="lazy"><span class="card-top-badge">S</span><span class="card-new">NEW · 1인 개발</span></div>
+                            <div class="nf-card-info"><div class="nf-card-kicker">3D TOP-VIEW ROGUELIKE ACTION</div><h3>11:59</h3><p>11시 59분에 멈춘 시간 속, 노인 시계공의 꿈을 지키는 쌍권총 고양이의 빌드형 로그라이크 액션.</p><div class="card-tags"><span>기획 · 개발</span><span>로그라이크</span><span>Unity</span></div></div>
+                        </article>
                         <article class="nf-card nf-landscape" onclick="openProjectDetail('nkk')">
                             <div class="card-media"><img src="assets/projects/nkk.jpg" alt="찍!찍!!찍!!!" loading="lazy"><span class="card-top-badge">S</span><span class="card-new">부팀장</span></div>
                             <div class="nf-card-info"><div class="nf-card-kicker">NKK STUDIO · 부팀장</div><h3>찍!찍!!찍!!!</h3><p>실험실 탈출 쥐 파괴·번식 게임. 튜토리얼·보스 기획과 웹 프로토타입.</p><div class="card-tags"><span>튜토리얼</span><span>보스</span><span>팀 프로젝트</span></div></div>
@@ -1843,9 +1895,13 @@
                             <div class="card-media"><img src="assets/projects/ratwar.jpg" alt="밴드 오브 마이스" loading="lazy"><span class="card-top-badge">S</span><span class="card-new">Windows 빌드</span></div>
                             <div class="nf-card-info"><div class="nf-card-kicker">TURN-BASED TACTICS</div><h3>밴드 오브 마이스</h3><p>고양이 총통에 맞서는 쥐 분대의 턴제 전술과 로스터 관리.</p><div class="card-tags"><span>전술</span><span>영구 사망</span><span>Unity</span></div></div>
                         </article>
-                        <article class="nf-card nf-landscape" onclick="openProjectDetail('ratknight')">
-                            <div class="card-media"><img src="assets/projects/ratknight.jpg" alt="기사쥐의 모험" loading="lazy"><span class="card-top-badge">S</span><span class="card-new">플레이 가능</span></div>
-                            <div class="nf-card-info"><div class="nf-card-kicker">2D ACTION METROIDVANIA</div><h3>기사쥐의 모험</h3><p>쓰레기로 만든 갑옷의 꼬마 기사쥐. 픽셀 팝아트 액션 메트로베니아.</p><div class="card-tags"><span>액션</span><span>메트로베니아</span><span>웹 프로토</span></div></div>
+                        <article class="nf-card nf-landscape" onclick="openProjectDetail('ratquixote')">
+                            <div class="card-media"><img src="assets/projects/ratquixote.jpg" alt="랫키호테" loading="lazy"><span class="card-top-badge">S</span><span class="card-new">보스 기획</span></div>
+                            <div class="nf-card-info"><div class="nf-card-kicker">2D ACTION METROIDVANIA</div><h3>랫키호테</h3><p>도시를 기사도의 세계로 오해한 시골 쥐의 액션 메트로베니아. 보스 7종 · 마지막 보스 기획.</p><div class="card-tags"><span>보스 기획</span><span>메트로베니아</span><span>팀 프로젝트</span></div></div>
+                        </article>
+                        <article class="nf-card nf-landscape" onclick="openProjectDetail('alone')">
+                            <div class="card-media"><img src="assets/projects/alone.jpg" alt="ALONE" loading="lazy"><span class="card-top-badge">S</span><span class="card-new">NEW</span></div>
+                            <div class="nf-card-info"><div class="nf-card-kicker">TOP-VIEW SOULSLIKE ACTION</div><h3>ALONE <small>(가제)</small></h3><p>기억을 잃은 로봇이 원한을 정화하며 부품으로 몸을 키우는 탑뷰 소울라이크 탐험 액션.</p><div class="card-tags"><span>컨셉 · 시스템</span><span>보스 · 존</span><span>Unity</span></div></div>
                         </article>
                         <article class="nf-card nf-landscape" onclick="openProjectDetail('ratpirate')">
                             <div class="card-media"><img src="assets/projects/ratpirate.jpg" alt="쥐항해 시대" loading="lazy"><span class="card-top-badge">S</span><span class="card-new">플레이 가능</span></div>
@@ -1854,10 +1910,6 @@
                         <article class="nf-card nf-landscape" onclick="openProjectDetail('lastsanctuary')">
                             <div class="card-media"><img src="lastsanctuary.png" alt="LAST SANCTUARY"><span class="card-top-badge">S</span><span class="card-new">팀 프로젝트</span></div>
                             <div class="nf-card-info"><div class="nf-card-kicker">DVELOCKET · TEAM MEMBER</div><h3>LAST SANCTUARY</h3><p>PC 생존 게임의 시스템·퀘스트·캐릭터 기획과 유니티, 밸런스, 번역, 메인 PV 제작.</p><div class="card-tags"><span>시스템 기획</span><span>전투 AI</span><span>캐릭터</span></div></div>
-                        </article>
-                        <article class="nf-card nf-landscape" onclick="openProjectDetail('smartfarm')">
-                            <div class="card-media"><img src="슬기로운재배생활.png" alt="슬기로운 재배생활"><span class="card-top-badge">S</span><span class="card-new">팀장</span></div>
-                            <div class="nf-card-info"><div class="nf-card-kicker">DVELOCKET · TEAM LEAD</div><h3>슬기로운 재배생활</h3><p>PC 타이쿤 게임의 전체 시스템 기획, 유니티 바이브 코딩, 테이블 작업과 밸런스 패치.</p><div class="card-tags"><span>타이쿤</span><span>경제 설계</span><span>테이블</span></div></div>
                         </article>
                     </div>
                     <button class="row-arrow right" onclick="scrollRow(this,1)" aria-label="다음">›</button>
@@ -2053,7 +2105,7 @@
             <div class="stage-3-wrap">
                 <div class="profile-tag">CAREER &amp; MAJOR PROJECTS</div>
                 <h2 class="stage-3-title">주요 경력 및 핵심 활동</h2>
-                <p class="stage-3-desc">LAST SANCTUARY, 슬기로운 재배생활, 데블다이스, 제임스텍의 프로젝트·근무 경험을 담당 업무 중심으로 정리했습니다.</p>
+                <p class="stage-3-desc">LAST SANCTUARY, 데블다이스, 제임스텍의 프로젝트·근무 경험을 담당 업무 중심으로 정리했습니다.</p>
                 <div class="career-activity-grid">
                     <article class="career-activity-card violet">
                         <div class="career-activity-media career-logo-media" aria-label="데블다이스 로고"><img src="logo_devildice.png" alt="데블다이스 로고" onerror="this.parentElement.className='career-activity-media career-symbol';this.parentElement.textContent='DEVIL DICE';"></div>
@@ -2066,10 +2118,6 @@
                     <article class="career-activity-card cyan">
                         <div class="career-activity-media"><img src="lastsanctuary.png" alt="LAST SANCTUARY"></div>
                         <div class="career-activity-body"><div class="career-activity-meta">디벨로켓 · 팀원 · 2026.07–2026.11</div><h3>LAST SANCTUARY</h3><p>전체 게임 시스템, 유니티 바이브 코딩, 테이블 작업·밸런스 패치와 번역, 퀘스트·캐릭터 기획, 메인 PV 제작에 참여했습니다.</p></div>
-                    </article>
-                    <article class="career-activity-card cyan">
-                        <div class="career-activity-media"><img src="슬기로운재배생활.png" alt="슬기로운 재배생활"></div>
-                        <div class="career-activity-body"><div class="career-activity-meta">디벨로켓 · 팀장 · 2026.06–2026.11</div><h3>슬기로운 재배생활</h3><p>전체 게임 시스템 기획, 유니티 바이브 코딩, 테이블 작업과 밸런스 패치를 담당했습니다.</p></div>
                     </article>
                 </div>
             </div>
@@ -2308,6 +2356,10 @@
                 <div class="row-viewport">
                     <button class="row-arrow left" onclick="scrollRow(this,-1)" aria-label="이전">‹</button>
                     <div class="row-track">
+                        <article class="nf-card nf-landscape" onclick="openProjectDetail('cattang')">
+                            <div class="card-media"><img src="assets/projects/cattang.jpg" alt="11:59" loading="lazy"><span class="card-top-badge">S</span><span class="card-new">NEW · 1인 개발</span></div>
+                            <div class="nf-card-info"><div class="nf-card-kicker">3D TOP-VIEW ROGUELIKE ACTION</div><h3>11:59</h3><p>11시 59분에 멈춘 시간 속, 노인 시계공의 꿈을 지키는 쌍권총 고양이의 빌드형 로그라이크 액션.</p></div>
+                        </article>
                         <article class="nf-card nf-landscape" onclick="openProjectDetail('nkk')">
                             <div class="card-media"><img src="assets/projects/nkk.jpg" alt="찍!찍!!찍!!!" loading="lazy"><span class="card-top-badge">S</span><span class="card-new">부팀장</span></div>
                             <div class="nf-card-info"><div class="nf-card-kicker">NKK STUDIO · 부팀장</div><h3>찍!찍!!찍!!!</h3><p>실험실 탈출 쥐 파괴·번식 게임. 튜토리얼·보스 기획과 웹 프로토타입.</p></div>
@@ -2316,9 +2368,13 @@
                             <div class="card-media"><img src="assets/projects/ratwar.jpg" alt="밴드 오브 마이스" loading="lazy"><span class="card-top-badge">S</span><span class="card-new">Windows 빌드</span></div>
                             <div class="nf-card-info"><div class="nf-card-kicker">TURN-BASED TACTICS</div><h3>밴드 오브 마이스</h3><p>고양이 총통에 맞서는 쥐 분대의 턴제 전술과 로스터 관리.</p></div>
                         </article>
-                        <article class="nf-card nf-landscape" onclick="openProjectDetail('ratknight')">
-                            <div class="card-media"><img src="assets/projects/ratknight.jpg" alt="기사쥐의 모험" loading="lazy"><span class="card-top-badge">S</span><span class="card-new">플레이 가능</span></div>
-                            <div class="nf-card-info"><div class="nf-card-kicker">2D ACTION METROIDVANIA</div><h3>기사쥐의 모험</h3><p>쓰레기로 만든 갑옷의 꼬마 기사쥐. 픽셀 팝아트 액션 메트로베니아.</p></div>
+                        <article class="nf-card nf-landscape" onclick="openProjectDetail('ratquixote')">
+                            <div class="card-media"><img src="assets/projects/ratquixote.jpg" alt="랫키호테" loading="lazy"><span class="card-top-badge">S</span><span class="card-new">보스 기획</span></div>
+                            <div class="nf-card-info"><div class="nf-card-kicker">2D ACTION METROIDVANIA</div><h3>랫키호테</h3><p>도시를 기사도의 세계로 오해한 시골 쥐의 액션 메트로베니아. 보스 7종 · 마지막 보스 기획.</p></div>
+                        </article>
+                        <article class="nf-card nf-landscape" onclick="openProjectDetail('alone')">
+                            <div class="card-media"><img src="assets/projects/alone.jpg" alt="ALONE" loading="lazy"><span class="card-top-badge">S</span><span class="card-new">NEW</span></div>
+                            <div class="nf-card-info"><div class="nf-card-kicker">TOP-VIEW SOULSLIKE ACTION</div><h3>ALONE <small>(가제)</small></h3><p>기억을 잃은 로봇이 원한을 정화하며 부품으로 몸을 키우는 탑뷰 소울라이크 탐험 액션.</p></div>
                         </article>
                         <article class="nf-card nf-landscape" onclick="openProjectDetail('ratpirate')">
                             <div class="card-media"><img src="assets/projects/ratpirate.jpg" alt="쥐항해 시대" loading="lazy"><span class="card-top-badge">S</span><span class="card-new">플레이 가능</span></div>
@@ -2327,10 +2383,6 @@
                         <article class="nf-card nf-landscape" onclick="openProjectDetail('lastsanctuary')">
                             <div class="card-media"><img src="lastsanctuary.png" alt="LAST SANCTUARY"><span class="card-top-badge">S</span></div>
                             <div class="nf-card-info"><div class="nf-card-kicker">DVELOCKET · TEAM MEMBER · 2026.07–11</div><h3>LAST SANCTUARY</h3><p>PC 생존 게임의 시스템·퀘스트·캐릭터 기획과 유니티, 밸런스, 번역, 메인 PV 제작.</p></div>
-                        </article>
-                        <article class="nf-card nf-landscape" onclick="openProjectDetail('smartfarm')">
-                            <div class="card-media"><img src="assets/art/smartfarm.png" alt="슬기로운 재배생활"><span class="card-top-badge">S</span></div>
-                            <div class="nf-card-info"><div class="nf-card-kicker">DVELOCKET · TEAM LEAD · 2026.06–11</div><h3>슬기로운 재배생활</h3><p>PC 타이쿤 게임의 전체 시스템 기획, 유니티 바이브 코딩, 테이블 작업과 밸런스 패치.</p></div>
                         </article>
                     </div>
                     <button class="row-arrow right" onclick="scrollRow(this,1)" aria-label="다음">›</button>
@@ -2502,6 +2554,7 @@
                         </button>
                         <div class="pd-player" id="projectDetailPlayer" hidden>
                             <iframe id="projectDetailFrame" title="웹 빌드 플레이" allow="fullscreen; autoplay; gamepad" allowfullscreen></iframe>
+                            <video id="projectDetailVideo" controls playsinline preload="none" hidden></video>
                         </div>
                     </div>
                     <div class="pd-player-bar">
@@ -2843,7 +2896,8 @@
             document.getElementById('projectDetailStartImg').src = project.image;
             document.getElementById('projectDetailStartLabel').textContent = play ? play.label : '';
             document.getElementById('projectDetailHint').textContent = play ? (play.hint || '') : '';
-            document.getElementById('projectDetailNewTab').href = play ? play.url : '#';
+            document.getElementById('projectDetailNewTab').href = play ? (play.url || play.video) : '#';
+            document.getElementById('projectDetailTabPlay').textContent = play && play.video ? '▶ 플레이 영상' : '▶ 플레이';
 
             overlay.classList.add('active');
             overlay.scrollTop = 0;
@@ -2868,22 +2922,29 @@
         // 웹빌드 맛보기: [플레이] 탭에서 각 게임 레포의 GitHub Pages 를 바로 실행
         function projectPlay(projectId) {
             const p = PORTFOLIO_PROJECTS.find(x => x.id === projectId);
-            return p && p.play && p.play.url ? p.play : null;
+            return p && p.play && (p.play.url || p.play.video) ? p.play : null;
         }
         function startProjectPlay() {
             const play = projectPlay(currentProjectId);
             if (!play) return;
-            document.getElementById('projectDetailFrame').src = play.url;
+            const frame = document.getElementById('projectDetailFrame');
+            const video = document.getElementById('projectDetailVideo');
+            frame.hidden = !!play.video;
+            video.hidden = !play.video;
+            if (play.video) { video.src = play.video; video.play().catch(() => {}); }
+            else frame.src = play.url;
             document.getElementById('projectDetailPlayer').hidden = false;
             document.getElementById('projectDetailStart').hidden = true;
             document.getElementById('projectDetailModal').classList.add('is-playing');
-            setTimeout(() => document.getElementById('projectDetailFrame').focus(), 300);
+            setTimeout(() => document.getElementById(play.video ? 'projectDetailVideo' : 'projectDetailFrame').focus(), 300);
         }
         function stopProjectPlay() {
             const box = document.getElementById('projectDetailPlayer');
             if (!box || box.hidden) return;
             if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
             document.getElementById('projectDetailFrame').src = 'about:blank';
+            const video = document.getElementById('projectDetailVideo');
+            video.pause(); video.removeAttribute('src'); video.load();
             box.hidden = true;
             document.getElementById('projectDetailStart').hidden = false;
             document.getElementById('projectDetailModal').classList.remove('is-playing');
@@ -2990,14 +3051,14 @@
             const counts = ['game', 'plan', 'data', 'career', 'etc']
                 .map(k => [k, p.docs.filter(d => d.kind === k).length]).filter(([, n]) => n)
                 .map(([k, n]) => `<span class="pf-folder-count k-${k}">${DOC_KIND_LABEL[k]} ${n}</span>`).join('')
-                + (p.play ? '<span class="pf-folder-count k-game">▶ 웹빌드 플레이</span>' : '');
+                + (p.play ? `<span class="pf-folder-count k-game">${p.play.video ? '▶ 플레이 영상' : '▶ 웹빌드 플레이'}</span>` : '');
             const info = PROJECT_DETAILS[p.id] ? `<button class="pf-folder-info" onclick="openProjectDetail('${p.id}', 'about')">작품 정보 ›</button>` : '';
             const playCard = p.play ? `<button type="button" class="nf-card nf-poster doc-poster is-game proj-${escapeHtml(p.id)}" onclick="openProjectDetail('${p.id}', true)">
-                <img class="doc-thumb" src="${escapeHtml(p.cover)}" alt="" loading="lazy" onerror="this.remove()">
+                <img class="doc-thumb" src="web/docs/play_${escapeHtml(p.id)}.jpg" alt="" loading="lazy" onerror="if(!this.dataset.f){this.dataset.f=1;this.src='${escapeHtml(p.cover)}'}else this.remove()">
                 <span class="doc-type">▶ PLAY</span><span class="doc-icon"><svg class="ic"><use href="#i-gamepad"/></svg></span>
-                <div class="doc-project">웹빌드</div>
+                <div class="doc-project">${p.play.video ? '플레이 영상' : '웹빌드'}</div>
                 <h4 class="doc-title">${escapeHtml(p.play.label)}</h4>
-                <div class="doc-hover"><p>${escapeHtml(p.play.hint || '')}</p><span class="doc-open">바로 플레이</span></div>
+                <div class="doc-hover"><p>${escapeHtml(p.play.hint || '')}</p><span class="doc-open">${p.play.video ? '영상 보기' : '바로 플레이'}</span></div>
             </button>` : '';
             return `<section class="pf-folder" data-folder="${escapeHtml(p.id)}">
                 <div class="pf-folder-head">
@@ -3144,11 +3205,12 @@
 
         // 작품 상세 데이터
         const PROJECT_DETAILS = {
-            smartfarm: { kicker:'DVELOCKET · TEAM LEAD', title:'슬기로운 재배생활', image:'슬기로운재배생활.png', goal:'농작물 재배와 유통 시장을 연결하는 PC 타이쿤 게임의 전체 시스템을 설계하고, 팀장이자 기획자로서 플레이 루프를 완성하는 것이 목표였습니다.', solution:'전체 시스템 구조를 먼저 정리한 뒤 유니티 바이브 코딩으로 핵심 객체와 상호작용을 검증했습니다. 테이블 작업으로 작물·시설·시장 수치를 구조화하고 밸런스 패치를 반복했습니다.', lesson:'기획서와 플레이 가능한 프로토타입을 빠르게 오가며 시스템의 문제를 조기에 발견하는 방법을 익혔고, 팀 단위 의사결정과 수치 기반 밸런싱 역량을 강화했습니다.' },
+            cattang: { kicker:'3D TOP-VIEW ROGUELIKE ACTION · 1인 개발', title:'11:59', image:'assets/projects/cattang.jpg', goal:'병상의 노인 시계공이 어릴 적 동경한 서부극 영웅, 쌍권총 고양이가 11시 59분에 멈춘 시간에서 탈출하려 싸우다 끝내 노인의 죽음을 받아들이고 떠나는 3D 탑뷰 빌드형 로그라이크 액션을 기획부터 Unity 구현까지 혼자 완성하는 것이 목표입니다. "허락된 시간이 다한 소중한 이는 보내 줘야 한다"는 이야기를 플레이로 전하고자 했습니다.', solution:'리볼버 실린더 12칸을 인벤토리로, 총탄 하나하나를 아이템으로 두는 "탄환 시계" 빌드 시스템을 중심에 놓고, 발사 순서 · 판정 시각 · 특성 단계 · 연산 슬롯이 맞물리도록 총 · 총탄 · 코스튬 기획서와 데이터 테이블을 설계했습니다. 서부 마을에서 거울 세계, 시계 장치 속, 무너지는 시간의 끝까지 5장의 스테이지 · 보스와 다리로 이어진 섬 마을, 장마다 열리는 꿈 연출과 엔딩을 레벨 · 스토리 기획서로 정리하고 Unity 6로 구현했습니다.', lesson:'시스템(실린더 · 시간)과 서사(멈춘 1분)를 하나의 상징으로 묶으면 UI · 보스 · 엔딩이 같은 메시지를 말하게 된다는 점을 확인했고, 기획서 → 데이터 테이블 → 구현 → 플레이 확인을 혼자 반복하며 문서를 실제 빌드 기준으로 계속 갱신하는 방법을 익혔습니다.' },
             lastsanctuary: { kicker:'DVELOCKET · TEAM MEMBER', title:'LAST SANCTUARY', image:'lastsanctuary.png', goal:'생존과 기지 운영을 결합한 PC 게임의 전체 시스템을 구축하고, 플레이어가 반복적으로 선택하고 성장하는 구조를 만드는 것이 목표였습니다.', solution:'유니티 바이브 코딩과 테이블 작업을 병행하고, 밸런스 패치로 시스템 수치를 조정했습니다. 퀘스트·캐릭터·번역·메인 PV까지 플레이 경험을 구성하는 콘텐츠를 함께 설계했습니다.', lesson:'시스템 기획은 개별 기능보다 퀘스트, 캐릭터, 수치, 영상 연출이 하나의 플레이 흐름으로 연결되어야 한다는 점을 배웠습니다.' },
             film: { kicker:'FILM PRODUCTION', title:'영화 제작활동', image:'film_banner.png', goal:'영화 제작 현장에서 홍보, 촬영, 음향, 미술, 제작 운영 등 다양한 역할을 수행하며 영상 제작 전반의 실무 경험을 쌓는 것이 목표였습니다.', solution:'2026 동국영화제 운영팀장, 2020 동국영화제 홍보와 PAPIC 콘텐츠 제작부터 학생영화 음향·미술·제작부·PD 업무까지 프로젝트별 요구에 맞춰 현장 운영, 예산, 로케이션, 소품, 데이터 관리를 담당했습니다.', lesson:'현장에서는 사전 계획과 실시간 커뮤니케이션이 결과물의 완성도를 좌우한다는 점을 익혔고, 영화 제작 경험을 게임의 연출·퀘스트·PV 제작으로 확장할 수 있게 되었습니다.' },
             nkk: { kicker:'NKK STUDIO · 부팀장', title:'찍!찍!!찍!!!', image:'assets/projects/nkk.jpg', goal:'기맞기획 11기 기업 협약 프로젝트 2팀(NKK 스튜디오)에서 실험실을 탈출하는 쥐들의 파괴·번식 게임을 웹 프로토타입에서 유니티로 옮기며, 반복 전투가 지루해지지 않는 진행 구조를 만드는 것이 목표였습니다.', solution:'튜토리얼 기획서에서 처음부터 모든 기능을 열지 않고 첫 탄생·10마리·고양이 첫 등장 같은 상황이 처음 생길 때 단계적으로 해금되는 구조를 설계했습니다. 보스 기획서에서는 5층마다 새 보스와 쿨타임 스킬, 2단계 발악을 넣어 리프레시 지점을 만들었습니다.', lesson:'부팀장으로서 팀원들의 증강·스테이지·성장 시스템과 담당 문서가 엑셀 테이블 기준으로 맞물리도록 조율하며, 문서와 데이터와 구현을 한 흐름으로 관리하는 방법을 익혔습니다.' },
-            ratknight: { kicker:'2D ACTION METROIDVANIA', title:'기사쥐의 모험', image:'assets/projects/ratknight.jpg', goal:'「찍!찍!!찍!!!」 기사쥐의 우직한 낭만을 이어받아, 도시의 쓰레기로 기사 장비를 만든 꼬마쥐가 전설의 명검을 찾아가는 픽셀 팝아트 액션 메트로베니아를 만드는 것이 목표입니다.', solution:'카타나 제로·할로우 나이트를 레퍼런스로 이동·베기·대시·내려찍기가 끊김 없이 이어지는 조작을 정의하고, 플랫하게 그린 원본을 코드로 도트화한 뒤 칼 궤적을 따라 휘는 칼빛과 팝아트 데미지 숫자를 얹는 연출 파이프라인을 웹 프로토로 검증했습니다.', lesson:'귀여운 겉모습과 묵직한 손맛의 대비처럼, 비주얼 콘셉트와 조작감을 같은 문서 안에서 함께 설계해야 플레이 감각이 일관된다는 점을 확인했습니다.' },
+            ratquixote: { kicker:'2D ACTION METROIDVANIA · 보스 기획', title:'랫키호테', image:'assets/projects/ratquixote.jpg', goal:'「기사쥐의 모험」 프로토를 팀 프로젝트로 키워, 기사를 꿈꾸는 시골 쥐가 현대 도시의 기술과 도시민을 성물 · 괴물로 오해하는 진지한 비극을 2D 액션 메트로베니아로 만드는 것이 목표입니다. 저는 보스 기획을 맡았습니다.', solution:'철갑거인 · 두꺼비 왕 · 돌 골렘 · 쌍총 사냥꾼 · 천둥새 · 철각 지네 보스를 공통 틀(등장 · 패턴 · 클리어 연출)로 정리하고 ver04까지 패턴을 다듬었습니다. 진엔딩 보스 「거울 속의 기사」는 내 이름과 칼을 훔친 가짜 기사라는 이야기를 페이즈와 패턴으로 풀어낸 기획서(v3)로 설계했고, 웹 프로토에서 유니티로 이식했습니다.', lesson:'보스의 이야기와 실제 모습, 패턴이 같은 메시지를 말해야 마지막 전투가 엔딩의 감정까지 이어진다는 점을 확인했습니다.' },
+            alone: { kicker:'TOP-VIEW SOULSLIKE ACTION · 가제', title:'ALONE', image:'assets/projects/alone.jpg', goal:'인류의 증오로 폐허가 된 지구에서, 한 과학자가 평화와 동심을 담아 만든 AGI 로봇이 기계에 깃든 원한을 정화하며 세계와 자기 표정을 되찾는 탑뷰 소울라이크 탐험 액션을 만드는 것이 목표입니다.', solution:'"스킬 = 파츠" 원칙으로 로프 팔 · 제트 · 캐논 같은 부품을 달 때마다 이동과 전투가 함께 넓어지는 성장 구조(골라 끼우는 몸 · 스킬 60)를 설계하고, 에너지 기둥을 부숴 회복을 막는 Z0 보스 「재의 감시자」와 새 이동 능력 없이 모든 파츠를 써먹게 하는 Z6 독성 늪 존을 기획했습니다.', lesson:'메트로베니아의 탐험 확장과 소울라이크의 패턴 파훼를 한 시스템(파츠)으로 묶으면, 성장 자체가 다음 지역과 보스를 푸는 열쇠가 된다는 점을 정리했습니다.' },
             ratpirate: { kicker:'TOP-VIEW NAVAL ACTION', title:'쥐항해 시대', image:'assets/projects/ratpirate.jpg', goal:'원작의 해적 쥐를 바다로 확장한 캐주얼 해전 액션으로, 비행 슈팅과는 다른 "배 몰기" 조작 재미와 눈에 보이는 성장을 만드는 것이 목표입니다.', solution:'옆구리를 적에게 돌려야 쏘는 뱃전 일제 사격을 핵심 조작으로 두고, 갤리선에서 현대 함정까지 실제 배 발전 순서대로 진화하는 배 16척과 장비 213종, 조선소 의뢰·합성·티어 업으로 이어지는 재화 순환을 설계해 웹 플레이어블로 구현했습니다.', lesson:'이미 검증한 아웃게임 구조(쥐 비행기 게임)를 새 장르에 맞게 변환하면서, 재사용할 구조와 장르 고유의 재미를 구분하는 기준을 세웠습니다.' },
             ratwar: { kicker:'TURN-BASED TACTICS', title:'밴드 오브 마이스', image:'assets/projects/ratwar.jpg', goal:'아트 슈피겔만의 「쥐」에서 영감을 받아, 고양이 총통에 맞서는 쥐 분대의 턴제 전술로 전쟁의 참혹함과 개인의 소중함을 전하는 것이 목표입니다.', solution:'엑스컴의 엄폐·명중률 공개·영구 사망과 다키스트 던전의 스트레스·로스터 교대를 결합하고, 부위파괴와 플랫한 톤의 고어로 비극성을 표현했습니다. 4막 16임무 캠페인과 땅굴파기·철조망 갉기 같은 쥐 특성 스킬을 Unity 6 URP로 구현했습니다.', lesson:'명중률 보정 항목을 모두 화면에 공개하는 것처럼, 확률 시스템은 숫자를 숨기지 않을 때 긴장감과 납득감을 함께 줄 수 있다는 점을 배웠습니다.' }
         };
@@ -3796,10 +3858,10 @@
         const PROJECT_PREVIEWS = {
             nkk: 'assets/previews/nkk.mp4',
             ratwar: 'assets/previews/ratwar.mp4',
-            ratknight: 'assets/previews/ratknight.mp4',
+            ratquixote: 'assets/previews/ratquixote.mp4',
             ratpirate: 'assets/previews/ratpirate.mp4',
             lastsanctuary: 'assets/previews/lastsanctuary.mp4',
-            smartfarm: 'assets/previews/smartfarm.mp4'
+            cattang: 'assets/previews/cattang.mp4'
         };
         function initProjectPreviews() {
             document.querySelectorAll('article.nf-landscape[onclick^="openProjectDetail"]').forEach(card => {
@@ -3822,6 +3884,13 @@
 
         const PORTFOLIO_HERO_SLIDES = [
             {
+                project: 'cattang',
+                image: 'assets/projects/cattang.jpg',
+                title: '11:59',
+                meta: '<span class="match">NEW · 플레이 영상</span><span>2026</span><span class="age">12</span><span>3D 탑뷰 빌드형 로그라이크 액션 · 1인 개발</span><span class="hd">HD</span>',
+                desc: '11시 59분에 멈춘 시간 속, 노인 시계공의 꿈을 지키는 쌍권총 고양이. 실린더 12칸 = 인벤토리인 탄환 빌드 시스템과 5장 스테이지 · 보스 · 스토리를 기획하고 Unity로 직접 구현했습니다.'
+            },
+            {
                 project: 'nkk',
                 image: 'assets/projects/nkk.jpg',
                 title: '찍!찍!!찍!!!',
@@ -3836,11 +3905,18 @@
                 desc: '고양이 총통에 맞서는 쥐 분대의 턴제 전술과 로스터 관리. 엑스컴과 다키스트 던전을 결합했습니다.'
             },
             {
-                project: 'ratknight',
-                image: 'assets/projects/ratknight.jpg',
-                title: '기사쥐의 모험',
-                meta: '<span class="match">웹빌드 플레이</span><span>2026</span><span class="age">12</span><span>2D 액션 메트로베니아</span><span class="hd">HD</span>',
-                desc: '도시의 쓰레기로 기사 장비를 만든 꼬마쥐가 전설의 명검을 찾아가는 픽셀 팝아트 액션 메트로베니아입니다.'
+                project: 'ratquixote',
+                image: 'assets/projects/ratquixote.jpg',
+                title: '랫키호테',
+                meta: '<span class="match">보스 기획</span><span>2026</span><span class="age">12</span><span>2D 액션 메트로베니아 · 팀 프로젝트</span><span class="hd">HD</span>',
+                desc: '기사를 꿈꾸는 시골 쥐가 현대 도시를 기사도의 세계로 오해하는 액션 메트로베니아. 보스 7종과 진엔딩 보스 「거울 속의 기사」를 기획했습니다.'
+            },
+            {
+                project: 'alone',
+                image: 'assets/projects/alone.jpg',
+                title: 'ALONE',
+                meta: '<span class="match">NEW</span><span>2026</span><span class="age">12</span><span>탑뷰 소울라이크 탐험 액션 · 가제</span><span class="hd">HD</span>',
+                desc: '기억을 잃은 로봇이 원한을 정화할수록 죽은 세계와 자기 표정이 되살아나는 탑뷰 소울라이크. 부품이 곧 스킬이 되는 성장 구조와 보스 · 존을 기획했습니다.'
             },
             {
                 project: 'ratpirate',
@@ -3855,13 +3931,6 @@
                 title: 'LAST SANCTUARY',
                 meta: '<span class="match">대표작</span><span>2026</span><span class="age">15</span><span>시스템 기획 · 팀 파송송계란탁</span><span class="hd">HD</span>',
                 desc: '생존과 기지 운영을 결합한 PC 게임. 전투 AI 행동 트리, 캐릭터·유물 시스템, 퀘스트와 메인 PV까지 기획했습니다.'
-            },
-            {
-                project: 'smartfarm',
-                image: 'assets/art/smartfarm.png',
-                title: '슬기로운 재배생활',
-                meta: '<span class="match">팀장 프로젝트</span><span>2026</span><span class="age">ALL</span><span>타이쿤 · 경제 설계 · Unity</span><span class="hd">HD</span>',
-                desc: '재배·제조·판매를 연결한 PC 타이쿤 게임입니다. 시스템 설계와 밸런스 테이블, UI 흐름을 총괄했습니다.'
             }
         ];
 

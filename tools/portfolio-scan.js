@@ -51,6 +51,8 @@ function scanPortfolio() {
         folders = fs.readdirSync(BASE_DIR, { withFileTypes: true }).filter(d => d.isDirectory()).map(d => d.name).sort((a, b) => a.localeCompare(b, 'ko'));
     } catch (e) { return { projects: [] }; }
 
+    // portfolio-meta.json 에서 hidden: true 인 폴더는 사이트에 올리지 않음
+    folders = folders.filter(f => !((meta.projects[f] || meta.projects[f.normalize('NFC')] || {}).hidden));
     const projects = folders.map(folder => {
         const pm = meta.projects[folder] || meta.projects[folder.normalize('NFC')] || {};
         const projectTitle = pm.title || folder.replace(/^\d+_/, '');

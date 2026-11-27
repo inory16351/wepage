@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-29T12:42:04.302Z",
+  "generatedAt": "2026-11-27T00:41:57.067Z",
   "projects": [
     {
       "id": "career",
@@ -50,6 +50,30 @@
       },
       "docs": [
         {
+          "name": "20261005_프로젝트_NKK_물리_로직_기획서_Ver_01_정승운_1.pdf",
+          "path": "포폴 정리용/01_찍찍찍/기획서/20261005_프로젝트_NKK_물리_로직_기획서_Ver_01_정승운_1.pdf",
+          "subfolder": "기획서",
+          "kind": "plan",
+          "project": "찍!찍!!찍!!!",
+          "title": "찍!찍!!찍!!! 물리 로직 기획서 Ver.01",
+          "desc": "쥐 이동 · 점프 · 충돌과 오브젝트 파괴에 쓰이는 물리 규칙 정의",
+          "type": "PDF",
+          "sizeBytes": 1494260,
+          "sizeFormatted": "1.4 MB"
+        },
+        {
+          "name": "20261005_프로젝트_NKK_코어_루프_시스템_기획서_Ver_02_정승운_1.pdf",
+          "path": "포폴 정리용/01_찍찍찍/기획서/20261005_프로젝트_NKK_코어_루프_시스템_기획서_Ver_02_정승운_1.pdf",
+          "subfolder": "기획서",
+          "kind": "plan",
+          "project": "찍!찍!!찍!!!",
+          "title": "찍!찍!!찍!!! 코어 루프 시스템 기획서 Ver.02",
+          "desc": "파괴 · 번식 · 탈출로 이어지는 핵심 플레이 루프와 시스템 간 연결 구조",
+          "type": "PDF",
+          "sizeBytes": 1517618,
+          "sizeFormatted": "1.4 MB"
+        },
+        {
           "name": "20261009_프로젝트 NKK_튜토리얼 기획서_정승운.pptx",
           "path": "포폴 정리용/01_찍찍찍/기획서/20261009_프로젝트 NKK_튜토리얼 기획서_정승운.pptx",
           "subfolder": "기획서",
@@ -62,16 +86,16 @@
           "sizeFormatted": "4.9 MB"
         },
         {
-          "name": "20261022_프로젝트 NKK_보스 기획서_정승운_Ver.01.pptx",
-          "path": "포폴 정리용/01_찍찍찍/기획서/20261022_프로젝트 NKK_보스 기획서_정승운_Ver.01.pptx",
+          "name": "20261022_프로젝트_NKK_보스_기획서_정승운_Ver_04.pdf",
+          "path": "포폴 정리용/01_찍찍찍/기획서/20261022_프로젝트_NKK_보스_기획서_정승운_Ver_04.pdf",
           "subfolder": "기획서",
           "kind": "plan",
           "project": "찍!찍!!찍!!!",
-          "title": "찍!찍!!찍!!! 보스 기획서 Ver.01",
-          "desc": "층별 보스 등장 구조, 보스 패턴·발악 단계와 보상 설계",
-          "type": "PPTX",
-          "sizeBytes": 5301468,
-          "sizeFormatted": "5.1 MB"
+          "title": "찍!찍!!찍!!! 보스 기획서 Ver.04",
+          "desc": "층별 보스 등장 구조, 보스 패턴·발악 단계와 보상 설계 (최신 Ver.04)",
+          "type": "PDF",
+          "sizeBytes": 2254639,
+          "sizeFormatted": "2.2 MB"
         },
         {
           "name": "MVP 구현범위_20260929_정승운_Ver01.md",
@@ -115,29 +139,41 @@
       ]
     },
     {
-      "id": "ratknight",
-      "folder": "03_기사쥐의 모험",
-      "title": "기사쥐의 모험",
-      "kicker": "2D ACTION METROIDVANIA · 가제",
-      "desc": "도시의 쓰레기로 기사 장비를 만든 꼬마쥐가 명검을 찾아가는 픽셀 팝아트 액션",
-      "cover": "assets/projects/ratknight.jpg",
+      "id": "ratquixote",
+      "folder": "03_랫키호테",
+      "title": "랫키호테",
+      "kicker": "2D ACTION METROIDVANIA · 보스 기획",
+      "desc": "기사를 꿈꾸는 시골 쥐가 현대 도시를 기사도의 세계로 오해하는 2D 액션 메트로베니아. 보스 7종과 진엔딩 마지막 보스 기획 담당",
+      "cover": "assets/projects/ratquixote.jpg",
       "play": {
-        "url": "https://inory16351.github.io/RatKnight/",
-        "label": "기사쥐의 모험 — 액션 프로토",
-        "hint": "← → 이동 · Z/Space 점프 · A/X/J 베기 · C/Shift 대시"
+        "url": "https://inory16351.github.io/RatQuixote/web/game.html",
+        "label": "랫키호테 — 웹빌드",
+        "hint": "← → 이동 · Z 점프 · X 베기 · 진행은 브라우저에 자동 저장 (그림이 많아 첫 로딩이 조금 걸려요)"
       },
       "docs": [
         {
-          "name": "20261029_기사쥐의 모험_컨셉기획서_v0.6_정승운.pptx",
-          "path": "포폴 정리용/03_기사쥐의 모험/기획서/20261029_기사쥐의 모험_컨셉기획서_v0.6_정승운.pptx",
+          "name": "20261113_RatQuixote_마지막 보스 기획서_v3.pptx",
+          "path": "포폴 정리용/03_랫키호테/기획서/20261113_RatQuixote_마지막 보스 기획서_v3.pptx",
           "subfolder": "기획서",
           "kind": "plan",
-          "project": "기사쥐의 모험",
-          "title": "기사쥐의 모험 컨셉 기획서 v0.6",
-          "desc": "픽셀 팝아트 2D 액션 메트로베니아 — 원페이지, 캐릭터·적·보스, 액션 모션, 이펙트 가이드, 전투 시스템",
+          "project": "랫키호테",
+          "title": "랫키호테 마지막 보스 기획서 v3",
+          "desc": "\"거울 속의 기사\" — 내 이름과 칼을 훔친 가짜 기사, 진엔딩 보스의 페이즈 · 패턴 · 연출 설계",
           "type": "PPTX",
-          "sizeBytes": 2093292,
-          "sizeFormatted": "2.0 MB"
+          "sizeBytes": 7495632,
+          "sizeFormatted": "7.1 MB"
+        },
+        {
+          "name": "20261113_RatQuixote_보스기획서_ver04.pptx",
+          "path": "포폴 정리용/03_랫키호테/기획서/20261113_RatQuixote_보스기획서_ver04.pptx",
+          "subfolder": "기획서",
+          "kind": "plan",
+          "project": "랫키호테",
+          "title": "랫키호테 보스 기획서 ver04",
+          "desc": "철갑거인 · 두꺼비 왕 · 돌 골렘 · 쌍총 사냥꾼 · 천둥새 · 철각 지네 보스 패턴, 천둥새 패턴 개정과 지네 경기장",
+          "type": "PPTX",
+          "sizeBytes": 35061645,
+          "sizeFormatted": "33.4 MB"
         }
       ]
     },
@@ -155,16 +191,52 @@
       },
       "docs": [
         {
-          "name": "쥐항해시대_컨셉기획_정승운.pptx",
-          "path": "포폴 정리용/04_쥐항해 시대/기획서/쥐항해시대_컨셉기획_정승운.pptx",
+          "name": "쥐해적_밸런스분석기획서.pptx",
+          "path": "포폴 정리용/04_쥐항해 시대/기획서/쥐해적_밸런스분석기획서.pptx",
           "subfolder": "기획서",
           "kind": "plan",
           "project": "쥐항해 시대",
-          "title": "쥐항해 시대 컨셉 기획서",
-          "desc": "탑뷰 해전 액션 — 뱃전 일제 사격 조작, 배 진화(갤리선→현대 함정), 장비·조선소 의뢰·재화 순환",
+          "title": "쥐 해적 밸런스 분석 · 난이도 곡선 정리",
+          "desc": "스테이지별 적 체력 · 화력과 플레이어 성장 곡선 비교, 난이도 구간 조정 근거",
           "type": "PPTX",
-          "sizeBytes": 6834268,
-          "sizeFormatted": "6.5 MB"
+          "sizeBytes": 1122938,
+          "sizeFormatted": "1.1 MB"
+        },
+        {
+          "name": "쥐해적_아웃게임강화기획서.pptx",
+          "path": "포폴 정리용/04_쥐항해 시대/기획서/쥐해적_아웃게임강화기획서.pptx",
+          "subfolder": "기획서",
+          "kind": "plan",
+          "project": "쥐항해 시대",
+          "title": "쥐 해적 아웃게임 강화 시스템 기획서",
+          "desc": "조선소 · 장비 강화 · 합성 · 티어 업으로 이어지는 아웃게임 성장 구조",
+          "type": "PPTX",
+          "sizeBytes": 2981205,
+          "sizeFormatted": "2.8 MB"
+        },
+        {
+          "name": "쥐해적_오브젝트아이템기획서.pptx",
+          "path": "포폴 정리용/04_쥐항해 시대/기획서/쥐해적_오브젝트아이템기획서.pptx",
+          "subfolder": "기획서",
+          "kind": "plan",
+          "project": "쥐항해 시대",
+          "title": "쥐 해적 오브젝트 · 아이템 시스템 기획서",
+          "desc": "바다 위 오브젝트 · 보물 상자 · 드랍 아이템 종류와 획득 · 효과 규칙",
+          "type": "PPTX",
+          "sizeBytes": 3495199,
+          "sizeFormatted": "3.3 MB"
+        },
+        {
+          "name": "쥐해적_컨셉기획서.pptx",
+          "path": "포폴 정리용/04_쥐항해 시대/기획서/쥐해적_컨셉기획서.pptx",
+          "subfolder": "기획서",
+          "kind": "plan",
+          "project": "쥐항해 시대",
+          "title": "쥐 해적 컨셉 기획서 v2.0",
+          "desc": "탑뷰 해전 액션 — 뱃전 일제 사격 조작, 배 진화(갤리선→현대 함정), 장비 · 조선소 의뢰 · 재화 순환",
+          "type": "PPTX",
+          "sizeBytes": 7187561,
+          "sizeFormatted": "6.9 MB"
         }
       ]
     },
@@ -300,85 +372,248 @@
       ]
     },
     {
-      "id": "smartfarm",
-      "folder": "06_슬기로운 재배생활",
-      "title": "슬기로운 재배생활",
-      "kicker": "DVELOCKET · TEAM WEED HOLDINGS · 팀장",
-      "desc": "재배·제조·유통을 잇는 PC 타이쿤. 시스템 기획서와 데이터 테이블",
-      "cover": "assets/art/smartfarm.png",
-      "play": null,
+      "id": "alone",
+      "folder": "07_ALONE",
+      "title": "ALONE",
+      "kicker": "TOP-VIEW SOULSLIKE ACTION · 가제",
+      "desc": "기억을 잃은 로봇이 원한을 정화할수록 죽은 세계와 자기 표정이 되살아나는 탑뷰 소울라이크 탐험 액션",
+      "cover": "assets/projects/alone.jpg",
+      "play": {
+        "url": "https://inory16351.github.io/ALONE/",
+        "label": "ALONE — WebGL 빌드",
+        "hint": "Unity WebGL · 키보드로 플레이 (첫 로딩 약 45MB)"
+      },
       "docs": [
         {
-          "name": "0709_UI재배시설기획_Ver02.pdf",
-          "path": "포폴 정리용/06_슬기로운 재배생활/기획서/0709_UI재배시설기획_Ver02.pdf",
+          "name": "20261106_ALONE_컨셉기획서_v0.3_정승운.pptx",
+          "path": "포폴 정리용/07_ALONE/기획서/20261106_ALONE_컨셉기획서_v0.3_정승운.pptx",
           "subfolder": "기획서",
           "kind": "plan",
-          "project": "슬기로운 재배생활",
-          "title": "슬기로운 재배생활 UI 재배시설 기획 Ver02",
-          "desc": "재배 시설 화면의 UI 구성, 슬롯·타이머 표시와 시설 업그레이드 화면 흐름",
-          "type": "PDF",
-          "sizeBytes": 1012457,
-          "sizeFormatted": "989 KB"
+          "project": "ALONE",
+          "title": "ALONE 컨셉 기획서 v0.3",
+          "desc": "폐허가 된 지구와 기억을 잃은 AGI 로봇 — 세계관, 탑뷰 소울라이크 조작, 부품 기반 성장과 메트로베니아 탐험 루프",
+          "type": "PPTX",
+          "sizeBytes": 5642459,
+          "sizeFormatted": "5.4 MB"
         },
         {
-          "name": "0718_시스템기획서_Ver03.pdf",
-          "path": "포폴 정리용/06_슬기로운 재배생활/기획서/0718_시스템기획서_Ver03.pdf",
+          "name": "20261107_ALONE_Z0보스기획서_v0.1_정승운.pptx",
+          "path": "포폴 정리용/07_ALONE/기획서/20261107_ALONE_Z0보스기획서_v0.1_정승운.pptx",
           "subfolder": "기획서",
           "kind": "plan",
-          "project": "슬기로운 재배생활",
-          "title": "슬기로운 재배생활 시스템 기획서 Ver03",
-          "desc": "재배·제조·판매·연구소·캐릭터·뽑기 시스템별 구성요소, 플로우차트, 데이터 테이블과 콘텐츠 순환 구조 정리",
-          "type": "PDF",
-          "sizeBytes": 1285028,
-          "sizeFormatted": "1.2 MB"
+          "project": "ALONE",
+          "title": "ALONE Z0 보스 기획서: 재의 감시자",
+          "desc": "에너지 기둥에서 힘을 받아 깨어나는 거대한 고철 짐승 — 기둥을 순서대로 부숴 회복을 막는 첫 보스",
+          "type": "PPTX",
+          "sizeBytes": 1190923,
+          "sizeFormatted": "1.1 MB"
         },
         {
-          "name": "무역소 테이블.xlsx",
-          "path": "포폴 정리용/06_슬기로운 재배생활/데이터 테이블/무역소 테이블.xlsx",
-          "subfolder": "데이터 테이블",
-          "kind": "data",
-          "project": "슬기로운 재배생활",
-          "title": "무역소 테이블",
-          "desc": "지역 해금 그룹, 지역별 판매 소요 시간, 식물별 지역 보너스, 무역소 시설 업그레이드 데이터",
-          "type": "XLSX",
-          "sizeBytes": 13625,
-          "sizeFormatted": "13 KB"
+          "name": "20261108_ALONE_스킬시스템기획서_v0.1_정승운.pptx",
+          "path": "포폴 정리용/07_ALONE/기획서/20261108_ALONE_스킬시스템기획서_v0.1_정승운.pptx",
+          "subfolder": "기획서",
+          "kind": "plan",
+          "project": "ALONE",
+          "title": "ALONE 스킬 시스템 기획서: 스킬 = 파츠",
+          "desc": "칼 하나로 깨어난 방랑자 — 부품을 달 때마다 몸이 자라고 할 수 있는 일이 늘어나는 스킬 구조",
+          "type": "PPTX",
+          "sizeBytes": 1322261,
+          "sizeFormatted": "1.3 MB"
         },
         {
-          "name": "설명 테이블.xlsx",
-          "path": "포폴 정리용/06_슬기로운 재배생활/데이터 테이블/설명 테이블.xlsx",
-          "subfolder": "데이터 테이블",
-          "kind": "data",
-          "project": "슬기로운 재배생활",
-          "title": "설명 테이블",
-          "desc": "적용 객체 ID별 게임 내 설명 스크립트 텍스트 테이블",
-          "type": "XLSX",
-          "sizeBytes": 14434,
-          "sizeFormatted": "14 KB"
+          "name": "20261109_ALONE_Z6독성늪기획서_v0.1_정승운.pptx",
+          "path": "포폴 정리용/07_ALONE/기획서/20261109_ALONE_Z6독성늪기획서_v0.1_정승운.pptx",
+          "subfolder": "기획서",
+          "kind": "plan",
+          "project": "ALONE",
+          "title": "ALONE Z6 독성 늪 존 기획서",
+          "desc": "유기체가 기계를 먹는 곳 — 새 이동 능력 없이 바닥에서 모든 파츠를 써먹는 존, 엘리트 2 + 존 보스",
+          "type": "PPTX",
+          "sizeBytes": 221462,
+          "sizeFormatted": "216 KB"
         },
         {
-          "name": "슬기로운재배생활_재배테이블.xlsx",
-          "path": "포폴 정리용/06_슬기로운 재배생활/데이터 테이블/슬기로운재배생활_재배테이블.xlsx",
-          "subfolder": "데이터 테이블",
-          "kind": "data",
-          "project": "슬기로운 재배생활",
-          "title": "재배 테이블",
-          "desc": "원료 식물별 성장 시간·해금 레벨/골드·고사 시간, 성장 단계 이미지 매핑, 시설 업그레이드(성장 보너스·밭 칸 수)",
-          "type": "XLSX",
-          "sizeBytes": 15106,
-          "sizeFormatted": "15 KB"
+          "name": "20261110_ALONE_성장스킬시스템기획서_v0.1_정승운.pptx",
+          "path": "포폴 정리용/07_ALONE/기획서/20261110_ALONE_성장스킬시스템기획서_v0.1_정승운.pptx",
+          "subfolder": "기획서",
+          "kind": "plan",
+          "project": "ALONE",
+          "title": "ALONE 성장 · 스킬 시스템: 골라 끼우는 몸",
+          "desc": "부위 슬롯 · 공용 노드 · 모듈 업그레이드 · 스킬 60 — 기계와 유기체에서 뜯어 온 부품으로 빌드 만들기",
+          "type": "PPTX",
+          "sizeBytes": 9939551,
+          "sizeFormatted": "9.5 MB"
+        }
+      ]
+    },
+    {
+      "id": "cattang",
+      "folder": "08_11시59분",
+      "title": "11:59",
+      "kicker": "3D TOP-VIEW ROGUELIKE ACTION · 1인 개발",
+      "desc": "병상의 노인 시계공의 꿈속 서부극 영웅 쌍권총 고양이가 11시 59분에 멈춘 시간에서 싸우다, 끝내 노인의 죽음을 받아들이는 3D 탑뷰 빌드형 로그라이크 액션. 기획 · 개발 1인",
+      "cover": "assets/projects/cattang.jpg",
+      "play": {
+        "video": "assets/play/cattang.mp4",
+        "label": "11:59 — 플레이 영상",
+        "hint": "메인 로비 연출 + 엔딩 '무너지는 마을' 실제 플레이 녹화 (2분 55초) · Unity 6 Windows 빌드"
+      },
+      "docs": [
+        {
+          "name": "1159_1장_기획서_20261117_정승운_Ver02.pptx",
+          "path": "포폴 정리용/08_11시59분/기획서/1159_1장_기획서_20261117_정승운_Ver02.pptx",
+          "subfolder": "기획서",
+          "kind": "plan",
+          "project": "11:59",
+          "title": "11:59 1장 기획서 Ver02",
+          "desc": "일그러진 서부 마을 — 스테이지 구성 · 일반 몬스터 · 중간 보스 · 보스 · 수치",
+          "type": "PPTX",
+          "sizeBytes": 1479863,
+          "sizeFormatted": "1.4 MB"
         },
         {
-          "name": "제조테이블.xlsx",
-          "path": "포폴 정리용/06_슬기로운 재배생활/데이터 테이블/제조테이블.xlsx",
+          "name": "1159_2장_기획서_20261125_정승운_Ver04.pptx",
+          "path": "포폴 정리용/08_11시59분/기획서/1159_2장_기획서_20261125_정승운_Ver04.pptx",
+          "subfolder": "기획서",
+          "kind": "plan",
+          "project": "11:59",
+          "title": "11:59 2장 기획서 Ver04",
+          "desc": "정지된 기차역 — 스테이지 · 몬스터 · 중간 보스 · 보스 · 수치 · 클리어 퀘스트",
+          "type": "PPTX",
+          "sizeBytes": 2338038,
+          "sizeFormatted": "2.2 MB"
+        },
+        {
+          "name": "1159_3장_기획서_20261118_정승운_Ver01.pptx",
+          "path": "포폴 정리용/08_11시59분/기획서/1159_3장_기획서_20261118_정승운_Ver01.pptx",
+          "subfolder": "기획서",
+          "kind": "plan",
+          "project": "11:59",
+          "title": "11:59 3장 기획서 Ver01",
+          "desc": "신기루 사막 = 거울 세계 — 스테이지 · 몬스터 · 중간 보스 · 보스 · 수치",
+          "type": "PPTX",
+          "sizeBytes": 2229491,
+          "sizeFormatted": "2.1 MB"
+        },
+        {
+          "name": "1159_4장_기획서_20261120_정승운_Ver02.pptx",
+          "path": "포폴 정리용/08_11시59분/기획서/1159_4장_기획서_20261120_정승운_Ver02.pptx",
+          "subfolder": "기획서",
+          "kind": "plan",
+          "project": "11:59",
+          "title": "11:59 4장 기획서 Ver02",
+          "desc": "시계 장치 속 — 스테이지 · 몬스터 · 중간 보스 · 보스 · 수치",
+          "type": "PPTX",
+          "sizeBytes": 1985088,
+          "sizeFormatted": "1.9 MB"
+        },
+        {
+          "name": "1159_5장_기획서_20261119_정승운_Ver01.pptx",
+          "path": "포폴 정리용/08_11시59분/기획서/1159_5장_기획서_20261119_정승운_Ver01.pptx",
+          "subfolder": "기획서",
+          "kind": "plan",
+          "project": "11:59",
+          "title": "11:59 5장 기획서 Ver01",
+          "desc": "무너지는 시간의 끝 — 마지막 장의 스테이지 · 몬스터 · 보스 '시간의 주인' · 수치",
+          "type": "PPTX",
+          "sizeBytes": 4548125,
+          "sizeFormatted": "4.3 MB"
+        },
+        {
+          "name": "1159_공통_레벨디자인_기획서_20261117_정승운_Ver03.pptx",
+          "path": "포폴 정리용/08_11시59분/기획서/1159_공통_레벨디자인_기획서_20261117_정승운_Ver03.pptx",
+          "subfolder": "기획서",
+          "kind": "plan",
+          "project": "11:59",
+          "title": "11:59 공통 레벨 디자인 기획서 Ver03",
+          "desc": "챕터 · 스테이지 · 전투방 제작 규칙, 보상과 상인, 적 · 보스 설계 규칙과 수치 기준",
+          "type": "PPTX",
+          "sizeBytes": 1678229,
+          "sizeFormatted": "1.6 MB"
+        },
+        {
+          "name": "1159_마을_기획서_20261118_정승운_Ver01.pptx",
+          "path": "포폴 정리용/08_11시59분/기획서/1159_마을_기획서_20261118_정승운_Ver01.pptx",
+          "subfolder": "기획서",
+          "kind": "plan",
+          "project": "11:59",
+          "title": "11:59 마을 기획서 Ver01",
+          "desc": "새벽의 섬 마을 — 진행 흐름 · 다리로 잇는 섬 해금 · NPC · 연출",
+          "type": "PPTX",
+          "sizeBytes": 5946249,
+          "sizeFormatted": "5.7 MB"
+        },
+        {
+          "name": "1159_스토리_기획서_20261124_정승운_Ver02.pptx",
+          "path": "포폴 정리용/08_11시59분/기획서/1159_스토리_기획서_20261124_정승운_Ver02.pptx",
+          "subfolder": "기획서",
+          "kind": "plan",
+          "project": "11:59",
+          "title": "11:59 스토리 기획서 Ver02",
+          "desc": "멈춘 1분의 꿈 — 오프닝 · 튜토리얼 · 장 클리어 꿈 연출 · 마을 대화의 전체 흐름",
+          "type": "PPTX",
+          "sizeBytes": 2018599,
+          "sizeFormatted": "1.9 MB"
+        },
+        {
+          "name": "1159_총_기획서_20261125_정승운_Ver03.pptx",
+          "path": "포폴 정리용/08_11시59분/기획서/1159_총_기획서_20261125_정승운_Ver03.pptx",
+          "subfolder": "기획서",
+          "kind": "plan",
+          "project": "11:59",
+          "title": "11:59 총 기획서 Ver03",
+          "desc": "양손 장착 규칙 · 총별 기본 수치 · 손별 고유 효과 · 스킬과 해금",
+          "type": "PPTX",
+          "sizeBytes": 1577648,
+          "sizeFormatted": "1.5 MB"
+        },
+        {
+          "name": "1159_총탄_기획서_20261125_정승운_Ver04.pptx",
+          "path": "포폴 정리용/08_11시59분/기획서/1159_총탄_기획서_20261125_정승운_Ver04.pptx",
+          "subfolder": "기획서",
+          "kind": "plan",
+          "project": "11:59",
+          "title": "11:59 총탄 기획서 Ver04",
+          "desc": "총탄 = 아이템, 실린더 12칸 = 인벤토리 — 자리 조건 · 특성 · 고유 효과 · 연산",
+          "type": "PPTX",
+          "sizeBytes": 4087066,
+          "sizeFormatted": "3.9 MB"
+        },
+        {
+          "name": "1159_컨셉_기획서_20261117_정승운_Ver03.pptx",
+          "path": "포폴 정리용/08_11시59분/기획서/1159_컨셉_기획서_20261117_정승운_Ver03.pptx",
+          "subfolder": "기획서",
+          "kind": "plan",
+          "project": "11:59",
+          "title": "11:59 컨셉 기획서 Ver03",
+          "desc": "핵심 재미 · 세계관 · 원페이지 · 비주얼 가이드 · 핵심 / 빌드 / 아웃게임 성장 시스템 전체 그림",
+          "type": "PPTX",
+          "sizeBytes": 8993138,
+          "sizeFormatted": "8.6 MB"
+        },
+        {
+          "name": "1159_코스튬_기획서_20261124_정승운_Ver04.pptx",
+          "path": "포폴 정리용/08_11시59분/기획서/1159_코스튬_기획서_20261124_정승운_Ver04.pptx",
+          "subfolder": "기획서",
+          "kind": "plan",
+          "project": "11:59",
+          "title": "11:59 코스튬 기획서 Ver04",
+          "desc": "코스튬 8벌의 규칙 · 효과 연출 · 업적 해금 흐름 · 의상실",
+          "type": "PPTX",
+          "sizeBytes": 19162902,
+          "sizeFormatted": "18.3 MB"
+        },
+        {
+          "name": "11시59분_데이터테이블.xlsx",
+          "path": "포폴 정리용/08_11시59분/데이터 테이블/11시59분_데이터테이블.xlsx",
           "subfolder": "데이터 테이블",
           "kind": "data",
-          "project": "슬기로운 재배생활",
-          "title": "제조 테이블",
-          "desc": "보약별 제조 속도·실패 확률·판매 가격, 필요 원료 식물 그룹과 수량, 제조 시설 업그레이드 보너스",
+          "project": "11:59",
+          "title": "11:59 데이터 테이블",
+          "desc": "총 · 총탄 · 적 · 보스 · 코스튬 수치 원본 테이블 (게임 CSV 생성 원본)",
           "type": "XLSX",
-          "sizeBytes": 15874,
-          "sizeFormatted": "16 KB"
+          "sizeBytes": 34706,
+          "sizeFormatted": "34 KB"
         }
       ]
     }

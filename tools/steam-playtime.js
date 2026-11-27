@@ -70,6 +70,12 @@ async function storeInfo(appid) {
             store: `https://store.steampowered.com/app/${g.appid}/`
         });
     }
+    // 스팀 로컬 기록은 게임을 지우거나 캐시가 정리되면 항목이 사라질 수 있음
+    //  → 이전 기록에만 있는 게임은 그대로 두고, 시간은 줄어들지 않게 큰 값을 씀
+    const seen = new Set(games.map(g => g.appid));
+    for (const g of games) { const p = prevById[g.appid]; if (p && p.hours > g.hours) { g.hours = p.hours; g.lastPlayed = g.lastPlayed || p.lastPlayed; } }
+    for (const p of prev.games || []) if (!seen.has(p.appid) && !EXCLUDE.includes(p.appid)) games.push(p);
+    games.sort((a, b) => b.hours - a.hours);
     const data = {
         source: 'Steam 클라이언트 기록 (localconfig.vdf)',
         profile: `https://steamcommunity.com/profiles/${STEAM_ID64}`,

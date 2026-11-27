@@ -1,8 +1,8 @@
 {
   "source": "Steam 클라이언트 기록 (localconfig.vdf)",
   "profile": "https://steamcommunity.com/profiles/76561198112205675",
-  "updatedAt": "2026-10-29",
-  "totalHours": 10432,
+  "updatedAt": "2026-11-27",
+  "totalHours": 10474,
   "games": [
     {
       "appid": 1904540,
@@ -109,6 +109,19 @@
       "store": "https://store.steampowered.com/app/268500/"
     },
     {
+      "appid": 1147560,
+      "name": "Skul: The Hero Slayer",
+      "genres": [
+        "액션",
+        "인디"
+      ],
+      "category": "etc",
+      "hours": 87.4,
+      "lastPlayed": "2026-11-03",
+      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1147560/library_600x900.jpg",
+      "store": "https://store.steampowered.com/app/1147560/"
+    },
+    {
       "appid": 1623730,
       "name": "Palworld (팰월드)",
       "genres": [
@@ -153,19 +166,6 @@
       "lastPlayed": "2024-10-21",
       "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/322330/library_600x900.jpg",
       "store": "https://store.steampowered.com/app/322330/"
-    },
-    {
-      "appid": 1147560,
-      "name": "Skul: The Hero Slayer",
-      "genres": [
-        "액션",
-        "인디"
-      ],
-      "category": "etc",
-      "hours": 45,
-      "lastPlayed": "2026-10-29",
-      "cover": "https://cdn.cloudflare.steamstatic.com/steam/apps/1147560/library_600x900.jpg",
-      "store": "https://store.steampowered.com/app/1147560/"
     },
     {
       "appid": 1158310,
