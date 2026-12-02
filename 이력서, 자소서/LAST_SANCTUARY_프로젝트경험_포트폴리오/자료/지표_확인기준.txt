@@ -1,0 +1,10 @@
+확인일: 2026-11-27 (Asia/Seoul)
+Analytics: https://itch.io/game/summary/4935484
+상단 표시값: Views 345, Downloads 16, Browser Plays 98, Ratings 9, Collections 3, Comments 8
+7d Impressions 65는 별도 최근 7일 지표.
+30일 및 September 2026 선택에서 상단 합계가 같은 것을 확인함. 그래프의 날짜 범위와 상단 합계를 구분함.
+공개 페이지: https://parksongho.itch.io/last-sanctuary
+공개 평점: 5.0/5, 평가 9건. 공개 상태: In development.
+지표는 팀 프로젝트 전체 결과이며 개인 작업과의 인과관계를 단정하지 않음.
+보관 프로토타입은 FSM 기반이므로 자기소개서의 행동 트리 표현을 최종 배포본의 확정 구조로 단정하지 않음.
+원본 기획서 작성 이력: 컨셉 Ver01 정승운, 비기오르 Ver01 정승운 / Ver02 박송호 일러스트, 유물발굴 정승운·이동현 공동. 기타 캐릭터 5종 초안은 이동현.

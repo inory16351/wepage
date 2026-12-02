@@ -1,0 +1,41 @@
+{
+  "files": [
+    {
+      "file": "20261127_정승운_11시59분_프로젝트경험_기획의도중심_Ver11.pptx",
+      "bytes": 15671081,
+      "sha256": "afd34ef95c2cfa7724bf422c529a466a8a5a9a09a6f1d733fe7fb917d2cef2f3"
+    },
+    {
+      "file": "20261127_정승운_11시59분_프로젝트경험_기획의도중심_Ver11.pdf",
+      "bytes": 4942068,
+      "sha256": "f08ed1da25a5fc495dc11b5bbc558f5714b309e10e6d3aeb39ce559bad82b4b3"
+    },
+    {
+      "file": "20261127_정승운_11시59분_프로젝트경험_기획의도중심_Ver11.md",
+      "bytes": 29434,
+      "sha256": "af4fb3ebb80917aad4782b60beac5fddea67227bba44c1d6b1df9d867082b060"
+    },
+    {
+      "file": "20261127_정승운_11시59분_컨셉기획서_의도중심_Ver07.pptx",
+      "bytes": 14728998,
+      "sha256": "4e8c49bedaabefcb0379ac13e3cdabc0c887a1d378a41934b5df251137926c01"
+    },
+    {
+      "file": "20261127_정승운_11시59분_컨셉기획서_의도중심_Ver07.pdf",
+      "bytes": 3679399,
+      "sha256": "6dc4325cf59a80f2de6112c0ce47f004d936c9c4765d3616ad752e28b92de770"
+    },
+    {
+      "file": "20261127_정승운_11시59분_컨셉기획서_의도중심_Ver07.md",
+      "bytes": 18774,
+      "sha256": "a791f0dd85676844eea58b8b87696b22e77c53b9234f3d449a94a0c628c43ec4"
+    }
+  ],
+  "experience_pages": 36,
+  "concept_pages": 27,
+  "font": "Noto Sans KR",
+  "changes": [
+    "컨셉 기획서 Ver07 / 경험 문서 내용 복사 제거 / 기획서 구성으로 재작성",
+    "스토리 맵 진행 구조 아이콘 교체 / 중앙 정렬 / 내용 연결"
+  ]
+}

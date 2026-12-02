@@ -1,0 +1,431 @@
+{
+  "updated": "2026-12-02",
+  "policy": "문서 종류별 최신본만 유지 / 이전 버전은 Git 이력으로 관리",
+  "files": [
+    {
+      "path": "11시59분_기획의도중심_시각자료/ending-concept.png",
+      "bytes": 2690715,
+      "sha256": "06f0bde96e76d454654656b4090658019212699f17f29a0dc9cd8055b960d152"
+    },
+    {
+      "path": "11시59분_기획의도중심_시각자료/fx-crown-mesh.png",
+      "bytes": 192491,
+      "sha256": "8b1ad33ae460d6201d944bc832da9069f270b0ba8b0146d53270796b55ea4cba"
+    },
+    {
+      "path": "11시59분_기획의도중심_시각자료/icons/clock.png",
+      "bytes": 9862,
+      "sha256": "68d8ef5d3e37ee6c84dce3f6183ec723694726128892adba6d56e2a44f623325"
+    },
+    {
+      "path": "11시59분_기획의도중심_시각자료/icons/combat.png",
+      "bytes": 8169,
+      "sha256": "8c37084dfa7b83ebcb7c73dedaa35ff25a0dc4a5628203a905d84dc2a8401998"
+    },
+    {
+      "path": "11시59분_기획의도중심_시각자료/icons/interact.png",
+      "bytes": 4764,
+      "sha256": "7b5a366ec163da63fb89a02c7c631eabb0f137878bd7af5a68abce816fd48bba"
+    },
+    {
+      "path": "11시59분_기획의도중심_시각자료/icons/place.png",
+      "bytes": 9006,
+      "sha256": "1daf3268b14781085ed95e6acf0af3e582bd8fece17e34425bb7bd68bfeac8a6"
+    },
+    {
+      "path": "11시59분_기획의도중심_시각자료/learning-concept.png",
+      "bytes": 2254123,
+      "sha256": "87783c8425ee8280c015f033c58ac56a9e56e2e5eaf97af1d5d8df96d7b04afd"
+    },
+    {
+      "path": "11시59분_기획의도중심_시각자료/PROMPTS.md",
+      "bytes": 4255,
+      "sha256": "5dc199fa20462c106f8d64f68516efc587428c9733285a583089d831b25def38"
+    },
+    {
+      "path": "11시59분_기획의도중심_시각자료/검토기록_Ver07_Ver11.json",
+      "bytes": 1600,
+      "sha256": "25a67e23cf3fb916f37d631019e372b188c3e5976d0cffdcf028614fa2c877aa"
+    },
+    {
+      "path": "11시59분_기획의도중심_시각자료/컨셉기획서_전체구성_Ver07.jpg",
+      "bytes": 335128,
+      "sha256": "c00785f953fb9e5105b14f372f541f07dfb39b7fdbee474f7a335ea1834bec52"
+    },
+    {
+      "path": "11시59분_기획의도중심_시각자료/프로젝트경험_전체구성_Ver11.jpg",
+      "bytes": 449684,
+      "sha256": "a8ab935d0a588b88f0789031523119bfec260f26e7c9366c4bb67d7016b81505"
+    },
+    {
+      "path": "20261127_정승운_11시59분_컨셉기획서_의도중심_Ver07.md",
+      "bytes": 18774,
+      "sha256": "a791f0dd85676844eea58b8b87696b22e77c53b9234f3d449a94a0c628c43ec4"
+    },
+    {
+      "path": "20261127_정승운_11시59분_컨셉기획서_의도중심_Ver07.pdf",
+      "bytes": 3679399,
+      "sha256": "6dc4325cf59a80f2de6112c0ce47f004d936c9c4765d3616ad752e28b92de770"
+    },
+    {
+      "path": "20261127_정승운_11시59분_컨셉기획서_의도중심_Ver07.pptx",
+      "bytes": 14728998,
+      "sha256": "4e8c49bedaabefcb0379ac13e3cdabc0c887a1d378a41934b5df251137926c01"
+    },
+    {
+      "path": "20261127_정승운_11시59분_프로젝트경험_기획의도중심_Ver11.md",
+      "bytes": 29434,
+      "sha256": "af4fb3ebb80917aad4782b60beac5fddea67227bba44c1d6b1df9d867082b060"
+    },
+    {
+      "path": "20261127_정승운_11시59분_프로젝트경험_기획의도중심_Ver11.pdf",
+      "bytes": 4942068,
+      "sha256": "f08ed1da25a5fc495dc11b5bbc558f5714b309e10e6d3aeb39ce559bad82b4b3"
+    },
+    {
+      "path": "20261127_정승운_11시59분_프로젝트경험_기획의도중심_Ver11.pptx",
+      "bytes": 15671081,
+      "sha256": "afd34ef95c2cfa7724bf422c529a466a8a5a9a09a6f1d733fe7fb917d2cef2f3"
+    },
+    {
+      "path": "20261127_정승운_랫키호테_보스구현_R&D_Ver05.html",
+      "bytes": 5562002,
+      "sha256": "ab819767b4a9e35b2eb5fde58abcdb0b8dab067076ac677855b641c6712baced"
+    },
+    {
+      "path": "20261127_정승운_랫키호테_보스구현_R&D_Ver05.pdf",
+      "bytes": 1456185,
+      "sha256": "431866cf935b16cd3c4ce60d6a94ee710df414ce920e91a9dfacdba3fe6c933a"
+    },
+    {
+      "path": "20261127_정승운_랫키호테_프로젝트경험_모션리깅R&D_시각화_Ver04.html",
+      "bytes": 6600241,
+      "sha256": "443f60463b7998ead741c7d07b7a5a61b5622832bb33b4bad4a4893e32483ca1"
+    },
+    {
+      "path": "20261127_정승운_랫키호테_프로젝트경험_모션리깅R&D_시각화_Ver04.pdf",
+      "bytes": 2314595,
+      "sha256": "08350fe6c1a03618b14ca3982f0ac8ac4cf6fcfff953dc21263793cea4ba155b"
+    },
+    {
+      "path": "20261127_정승운_이력서_제출용_Ver05.html",
+      "bytes": 26787184,
+      "sha256": "9c721ae2c6a84031fb9e9c449a010af5c71be4b3cb94edacf98a8276283812d6"
+    },
+    {
+      "path": "20261127_정승운_이력서_제출용_Ver05.pdf",
+      "bytes": 1494259,
+      "sha256": "848e42d68ef15d3826acabbe4a3b14473a44c33822234de56d9283ac5de5d172"
+    },
+    {
+      "path": "20261127_정승운_자기소개서_레이아웃_Ver04.pdf",
+      "bytes": 88687,
+      "sha256": "3b862a45bfae8418ab48bc98fd75da39301c86aaf3361b980614f3bbd0fb81cf"
+    },
+    {
+      "path": "LAST_SANCTUARY_프로젝트경험_포트폴리오/20261127_정승운_LAST_SANCTUARY_프로젝트경험_포트폴리오_Ver06.html",
+      "bytes": 6254083,
+      "sha256": "df4e8aa814250492fe29c38b825e8abbd8a367aa635cc1f7a9a839259fe965d3"
+    },
+    {
+      "path": "LAST_SANCTUARY_프로젝트경험_포트폴리오/20261127_정승운_LAST_SANCTUARY_프로젝트경험_포트폴리오_Ver06.pdf",
+      "bytes": 3762778,
+      "sha256": "dfef15f3f79d44f6b716f96b4f77c378bce99200e742531d2ee96420b6c4d1ae"
+    },
+    {
+      "path": "LAST_SANCTUARY_프로젝트경험_포트폴리오/자료/20260730_캐릭터 능력치 정의_Ver01_파송송계란탁.xlsx",
+      "bytes": 10012,
+      "sha256": "56edc25a7e4ad586285b6f1f5d194fce39db3c55f52eb4089525ce310ea59530"
+    },
+    {
+      "path": "LAST_SANCTUARY_프로젝트경험_포트폴리오/자료/Unity_데이터_연결구조_Ver06.png",
+      "bytes": 89862,
+      "sha256": "b273446e2b7b578642ef2c0f7990260ab54077ac27a807afb3e77db43655c8ce"
+    },
+    {
+      "path": "LAST_SANCTUARY_프로젝트경험_포트폴리오/자료/verification.json",
+      "bytes": 448,
+      "sha256": "3cef4d456cdda33704be9dd841672e1ed933a1f00caaf6685e478565bb4b9bed"
+    },
+    {
+      "path": "LAST_SANCTUARY_프로젝트경험_포트폴리오/자료/대사와_보상_ID_참조구조_Ver06.png",
+      "bytes": 68693,
+      "sha256": "b7d2a954f6b667b6ffd44a11859fd2ec2d756074afe719370ae7ca0971efd83e"
+    },
+    {
+      "path": "LAST_SANCTUARY_프로젝트경험_포트폴리오/자료/데이터_파트_생성배경_Ver06.png",
+      "bytes": 2006169,
+      "sha256": "c9c453ed9ea565a7156ac971d69b3005d6ae28e73baeb411e44c986f0106d39f"
+    },
+    {
+      "path": "LAST_SANCTUARY_프로젝트경험_포트폴리오/자료/설명용 테이블.xlsx",
+      "bytes": 10438,
+      "sha256": "6820c3d7586a772df7325ef882e017fb85a2332bd9502ef260b360ad573ee172"
+    },
+    {
+      "path": "LAST_SANCTUARY_프로젝트경험_포트폴리오/자료/지표_확인기준.txt",
+      "bytes": 956,
+      "sha256": "3e8f842c645c08997fc2883373e4dce60d3882e50d7d963d5198cbf101adfa0d"
+    },
+    {
+      "path": "LAST_SANCTUARY_프로젝트경험_포트폴리오/자료/통그림_프레임_애니메이션_Ver06.png",
+      "bytes": 154394,
+      "sha256": "f34b236261483c1f9c100001bb3f4827876c0d79144b3e3d9a55e0b78345ac16"
+    },
+    {
+      "path": "LAST_SANCTUARY_프로젝트경험_포트폴리오/자료/포트폴리오_본문.txt",
+      "bytes": 15665,
+      "sha256": "301957a5435e4cf6b6bc627ab6035dd79e2c3a633eb2fb4d1c9d2a80185e4746"
+    },
+    {
+      "path": "찍찍찍_프로젝트경험_포트폴리오/20261127_정승운_찍찍찍_비주얼제작_포트폴리오_Ver01.pdf",
+      "bytes": 6038316,
+      "sha256": "585d73ee6b4664703e7075ca96e3581a02738102654af015bac661f4e722d237"
+    },
+    {
+      "path": "찍찍찍_프로젝트경험_포트폴리오/20261127_정승운_찍찍찍_비주얼제작_포트폴리오_Ver01.pptx",
+      "bytes": 14501352,
+      "sha256": "22249655da51035e2a47ca641d7425bed0a993a3f1df0164d73815127ecf2bca"
+    },
+    {
+      "path": "찍찍찍_프로젝트경험_포트폴리오/20261127_정승운_찍찍찍_컨셉기획서_Ver03.pdf",
+      "bytes": 5919615,
+      "sha256": "10d647f2401a9fb0e22ba83f0d931f1ff86fd6d684572cbb9887acfb1602096c"
+    },
+    {
+      "path": "찍찍찍_프로젝트경험_포트폴리오/20261127_정승운_찍찍찍_컨셉기획서_Ver03.pptx",
+      "bytes": 14489608,
+      "sha256": "3afcf73745b9d7bbcd13b6d3bd2759258baa9d222be44c03d57be58836303162"
+    },
+    {
+      "path": "찍찍찍_프로젝트경험_포트폴리오/20261127_정승운_찍찍찍_프로젝트경험_포트폴리오_Ver07.pdf",
+      "bytes": 29363515,
+      "sha256": "0fcbb436f2e8a466d0f0d11e8853072504712fcb565be9000dace8d4a0aadcef"
+    },
+    {
+      "path": "찍찍찍_프로젝트경험_포트폴리오/20261127_정승운_찍찍찍_프로젝트경험_포트폴리오_Ver07.pptx",
+      "bytes": 13490191,
+      "sha256": "fb96abb762c776496640a315881ccd40f8f33aa02c11d40aeba6fcdcd7a1013d"
+    },
+    {
+      "path": "찍찍찍_프로젝트경험_포트폴리오/자료/비주얼제작/비주얼제작_01.png",
+      "bytes": 162715,
+      "sha256": "7c67ec2fed8f1e30d7798e0d4afeb6cc86e9145056410e49f64161038a240c7f"
+    },
+    {
+      "path": "찍찍찍_프로젝트경험_포트폴리오/자료/비주얼제작/비주얼제작_02.png",
+      "bytes": 173463,
+      "sha256": "5f7efa866072e25cfac168e0a9cc50a8def817d88510e01ad445a13f378bbfd2"
+    },
+    {
+      "path": "찍찍찍_프로젝트경험_포트폴리오/자료/비주얼제작/비주얼제작_03.png",
+      "bytes": 188312,
+      "sha256": "0157dce682e2c9247c3fde981a47e396262646bd4cf1bc701ac76f184b5de1d8"
+    },
+    {
+      "path": "찍찍찍_프로젝트경험_포트폴리오/자료/비주얼제작/비주얼제작_04.png",
+      "bytes": 252436,
+      "sha256": "81ed0b2a0fa9c6a07d59ba6617bdce958bf24a22b8aac27270859209549de608"
+    },
+    {
+      "path": "찍찍찍_프로젝트경험_포트폴리오/자료/사례중심_Ver07/01.png",
+      "bytes": 746637,
+      "sha256": "a3ca4421e49c7e7a8dcda8cd1dce8d836b9bc1029360362f308a56c32f6d57e1"
+    },
+    {
+      "path": "찍찍찍_프로젝트경험_포트폴리오/자료/사례중심_Ver07/02.png",
+      "bytes": 90915,
+      "sha256": "aef1e39bd989426ac7aea1c200f3fc46b6a0090c67c7508ec7c74386658b3faa"
+    },
+    {
+      "path": "찍찍찍_프로젝트경험_포트폴리오/자료/사례중심_Ver07/03.png",
+      "bytes": 378874,
+      "sha256": "016b05af1b97ca598b4fea0de6fa66ea30fe08986ff094966f889facae620d21"
+    },
+    {
+      "path": "찍찍찍_프로젝트경험_포트폴리오/자료/사례중심_Ver07/04.png",
+      "bytes": 172772,
+      "sha256": "6776567812551a1a396e3756def21ba568841ee0bd3e4d1a337bc294e12eb130"
+    },
+    {
+      "path": "찍찍찍_프로젝트경험_포트폴리오/자료/사례중심_Ver07/05.png",
+      "bytes": 78833,
+      "sha256": "1123c8bfb440f67d9f4ab17456a0311531c8ac2e8ddcb01c34d6d0eaf390c3ed"
+    },
+    {
+      "path": "찍찍찍_프로젝트경험_포트폴리오/자료/사례중심_Ver07/06.png",
+      "bytes": 257071,
+      "sha256": "6288af5c27dffab8e788b99fa8b89f6a36968aa8edd891e5862062ecb0e3e827"
+    },
+    {
+      "path": "찍찍찍_프로젝트경험_포트폴리오/자료/사례중심_Ver07/07.png",
+      "bytes": 195560,
+      "sha256": "5f9d939747c620ebe901e767112659edf125220d75ac30c58efb61d3cb7bc94d"
+    },
+    {
+      "path": "찍찍찍_프로젝트경험_포트폴리오/자료/사례중심_Ver07/08.png",
+      "bytes": 269614,
+      "sha256": "bc3dadddb7e6011280e17c60731ab5e66a958c976414a95cc56c1ae130e08c1f"
+    },
+    {
+      "path": "찍찍찍_프로젝트경험_포트폴리오/자료/사례중심_Ver07/09.png",
+      "bytes": 88355,
+      "sha256": "54da4c96571f22ce8dd6855562d143dd3cb65525ebbb2853ae3367ee18eb5a36"
+    },
+    {
+      "path": "찍찍찍_프로젝트경험_포트폴리오/자료/사례중심_Ver07/10.png",
+      "bytes": 397705,
+      "sha256": "d67805275c30c2ef1c59163657e5c604dbbdece8c63618531d48d8c777ce82b0"
+    },
+    {
+      "path": "찍찍찍_프로젝트경험_포트폴리오/자료/사례중심_Ver07/11.png",
+      "bytes": 501650,
+      "sha256": "7051a9f135d28619c8a5a5cf7a05c6b695437cf853578718fe8ccbd86bcfac13"
+    },
+    {
+      "path": "찍찍찍_프로젝트경험_포트폴리오/자료/사례중심_Ver07/12.png",
+      "bytes": 485227,
+      "sha256": "d5a2aa0ec137cce5d73f0fca0ff8df8a49f4fab6f6e9d8aaa6e7e9a842831277"
+    },
+    {
+      "path": "찍찍찍_프로젝트경험_포트폴리오/자료/사례중심_Ver07/13.png",
+      "bytes": 87059,
+      "sha256": "b870332792dbf5b7b88f8d4d462abb3bbeb9ef97ce652a46a6d6ab68668ece68"
+    },
+    {
+      "path": "찍찍찍_프로젝트경험_포트폴리오/자료/사례중심_Ver07/14.png",
+      "bytes": 481307,
+      "sha256": "a40baa7662de3a2a32409c9263d462521e87b599f19462af2cba3f2bf2d84b69"
+    },
+    {
+      "path": "찍찍찍_프로젝트경험_포트폴리오/자료/사례중심_Ver07/15.png",
+      "bytes": 90454,
+      "sha256": "9dd264eba547d84dd82f86532b2a2f0b2af5891412df2cac5464bb082b42266d"
+    },
+    {
+      "path": "찍찍찍_프로젝트경험_포트폴리오/자료/사례중심_Ver07/16.png",
+      "bytes": 124122,
+      "sha256": "31193a8aeb7c01a8180f14ea6af36afde9773f4ee8896a0871f6826daae6e056"
+    },
+    {
+      "path": "찍찍찍_프로젝트경험_포트폴리오/자료/사례중심_Ver07/17.png",
+      "bytes": 464495,
+      "sha256": "5be38718451c56acd44a2eb3794df7919418d7912bee577f8431a8570858b19f"
+    },
+    {
+      "path": "찍찍찍_프로젝트경험_포트폴리오/자료/사례중심_Ver07/18.png",
+      "bytes": 548567,
+      "sha256": "1add9356f4a70df3268a707345e54d003a4519276ae29716da209923aee809a3"
+    },
+    {
+      "path": "찍찍찍_프로젝트경험_포트폴리오/자료/사례중심_Ver07/19.png",
+      "bytes": 331857,
+      "sha256": "95e756865b6e1d01392defd7c03d3a51211ccbf21e120f0d0b16d0d46103246b"
+    },
+    {
+      "path": "찍찍찍_프로젝트경험_포트폴리오/자료/사례중심_Ver07/20.png",
+      "bytes": 89960,
+      "sha256": "b2d7151c541b6ae77c72bef7a183f37e0c0067656c741855deadba57bfd9dc04"
+    },
+    {
+      "path": "찍찍찍_프로젝트경험_포트폴리오/자료/사례중심_Ver07/21.png",
+      "bytes": 371647,
+      "sha256": "db48965e1b6cea8ebe3ec215d69f5c5d0db6bfa763c52522c9549d049452cf4e"
+    },
+    {
+      "path": "찍찍찍_프로젝트경험_포트폴리오/자료/사례중심_Ver07/22.png",
+      "bytes": 386223,
+      "sha256": "aa686575994cd857077698d35c14ecb496b22d90fedd6dd397e67dc82d8532ef"
+    },
+    {
+      "path": "찍찍찍_프로젝트경험_포트폴리오/자료/사례중심_Ver07/experience-v9-manuscript.md",
+      "bytes": 12018,
+      "sha256": "5d3e89988683bc909bbf20add4202cdc62ec9608b96ff23303d97e308a77316c"
+    },
+    {
+      "path": "찍찍찍_프로젝트경험_포트폴리오/자료/사례중심_Ver07/인게임_녹화프레임/baseline.jpg",
+      "bytes": 224705,
+      "sha256": "ea9b800bf7c43e909d4e010b06152bbe8fd70434494b7c32607e5bb57fd4ccdc"
+    },
+    {
+      "path": "찍찍찍_프로젝트경험_포트폴리오/자료/사례중심_Ver07/인게임_녹화프레임/bomber-prepare.jpg",
+      "bytes": 101767,
+      "sha256": "f120f3dceace8030d4ab8c144eeb4df13ed98eee33202f4d0d43d735859a9368"
+    },
+    {
+      "path": "찍찍찍_프로젝트경험_포트폴리오/자료/사례중심_Ver07/인게임_녹화프레임/bomber-super-wide.jpg",
+      "bytes": 137605,
+      "sha256": "c5a2f81cb2e94426593f86d65c1a264c5b5857f2dd7bcedbc0dce850ad66f9af"
+    },
+    {
+      "path": "찍찍찍_프로젝트경험_포트폴리오/자료/사례중심_Ver07/인게임_녹화프레임/bomber-super.jpg",
+      "bytes": 180753,
+      "sha256": "05ee96454986bbcfe36e9d3811f593d15a4d84b66fa699bcf436fd124f82cba8"
+    },
+    {
+      "path": "찍찍찍_프로젝트경험_포트폴리오/자료/사례중심_Ver07/인게임_녹화프레임/bomber-ult-sq.jpg",
+      "bytes": 117201,
+      "sha256": "fe1573cd80b236b464c608afc7cb504e07bd8c3ce7359cf0fb28112b42bc6e1c"
+    },
+    {
+      "path": "찍찍찍_프로젝트경험_포트폴리오/자료/사례중심_Ver07/인게임_녹화프레임/bomber-ult.jpg",
+      "bytes": 228401,
+      "sha256": "9e9c530de6d1b4b6fff0cf63dda046ea83aa394dbdd63e33230c2ca67600fccb"
+    },
+    {
+      "path": "찍찍찍_프로젝트경험_포트폴리오/자료/사례중심_Ver07/인게임_녹화프레임/boss-crowd.jpg",
+      "bytes": 214051,
+      "sha256": "1aa51d6f2998425415ad17a9afcd7941e66fe164fc8127b839b04b8813ff24cd"
+    },
+    {
+      "path": "찍찍찍_프로젝트경험_포트폴리오/자료/사례중심_Ver07/인게임_녹화프레임/boss-hp.jpg",
+      "bytes": 204231,
+      "sha256": "e2f7da55753dbaa6316a0258fcbb2dba78ae2e51859b56f9050d76c6389b37d1"
+    },
+    {
+      "path": "찍찍찍_프로젝트경험_포트폴리오/자료/사례중심_Ver07/인게임_녹화프레임/fondue-intro.jpg",
+      "bytes": 177907,
+      "sha256": "1ef112f22f93ea91df7fa904ea183d12d24b23781a70a60c0826e1be46015f8a"
+    },
+    {
+      "path": "찍찍찍_프로젝트경험_포트폴리오/자료/사례중심_Ver07/인게임_녹화프레임/fondue-main.jpg",
+      "bytes": 342373,
+      "sha256": "ad4173f9e33fbb6dc7b3a796d15e67a9a542562e20ae53a816f6583b54782deb"
+    },
+    {
+      "path": "찍찍찍_프로젝트경험_포트폴리오/자료/사례중심_Ver07/인게임_녹화프레임/fondue-result.jpg",
+      "bytes": 302509,
+      "sha256": "066e57f95061ff5ee6672c49c447fe3fbe662347f8c12f139f314885d0a599c6"
+    },
+    {
+      "path": "찍찍찍_프로젝트경험_포트폴리오/자료/사례중심_Ver07/인게임_녹화프레임/rig-fiveg.jpg",
+      "bytes": 30785,
+      "sha256": "4ed62a28b4cc548012c7501970c91cd4f96da36002520d27a04ec1239fdda148"
+    },
+    {
+      "path": "찍찍찍_프로젝트경험_포트폴리오/자료/사례중심_Ver07/인게임_녹화프레임/rig-knight.jpg",
+      "bytes": 35437,
+      "sha256": "665727ecdf01a540313485f14501bc6577be1098df4815d1a25cf104cc6e503a"
+    },
+    {
+      "path": "찍찍찍_프로젝트경험_포트폴리오/자료/사례중심_Ver07/인게임_녹화프레임/rig-pcmouse.jpg",
+      "bytes": 14857,
+      "sha256": "6c1e787a5a881dd0335cbb3414e1d5bef2ee4369ccdfb16e5bfc370bd36750d1"
+    },
+    {
+      "path": "찍찍찍_프로젝트경험_포트폴리오/자료/사례중심_Ver07/인게임_녹화프레임/rush-cursor.jpg",
+      "bytes": 28474,
+      "sha256": "a9bf44ba7ef67e9fa151e761e7d1ddbb841ab061491f43ddb96bed4d21dc51c4"
+    },
+    {
+      "path": "찍찍찍_프로젝트경험_포트폴리오/자료/사례중심_Ver07/인게임_녹화프레임/rush-mark.jpg",
+      "bytes": 336904,
+      "sha256": "09afb229a0cdf3c79b914dd47a0d83dac93e4d2130e4dc3205bebcbc8c820ead"
+    },
+    {
+      "path": "찍찍찍_프로젝트경험_포트폴리오/자료/사례중심_Ver07/인게임_녹화프레임/streamer-main.jpg",
+      "bytes": 147161,
+      "sha256": "75a056e45ce5b09492bc5a4a714df4b51a318c3c9e6ea95c2d1e5f7cc7a52333"
+    }
+  ]
+}

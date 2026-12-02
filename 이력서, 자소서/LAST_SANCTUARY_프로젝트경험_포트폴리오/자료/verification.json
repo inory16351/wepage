@@ -1,0 +1,25 @@
+{
+  "pages": 20,
+  "used_fonts": [
+    "NotoSansKR-Bold",
+    "NotoSansKR-Regular"
+  ],
+  "embedded_fonts": [
+    "AAAAAA+NotoSansKR-Bold",
+    "AAAAAA+NotoSansKR-Regular",
+    "AAAAAB+NotoSansKR-Bold",
+    "AAAAAB+NotoSansKR-Regular",
+    "Helvetica"
+  ],
+  "links": 0,
+  "toc_links": 4,
+  "toc_destinations": [
+    3,
+    6,
+    11,
+    16
+  ],
+  "out_of_bounds_words": 0,
+  "middle_dot_count": 0,
+  "pdf_bytes": 3762778
+}
