@@ -1,0 +1,85 @@
+{
+  "document": "20261202_정승운_11시59분_프로젝트경험_Ver18",
+  "pages": 37,
+  "native_text_overflow": 0,
+  "package_findings": 0,
+  "layout_findings": 0,
+  "layout_warnings": 0,
+  "fonts": [
+    "Noto Sans KR"
+  ],
+  "chapter_layout": "left text / right key image",
+  "image_count": 9,
+  "reference_document": "LAST SANCTUARY 프로젝트 경험 Ver06",
+  "chapter_hierarchy": {
+    "number_and_title": 56,
+    "description": 24,
+    "pages": [
+      4,
+      7,
+      10,
+      14,
+      22,
+      25,
+      28,
+      35
+    ],
+    "titles": [
+      "프로젝트 발단",
+      "메카닉스와 스토리의 연계",
+      "주제의식 표현을 위한 시스템 설계",
+      "바이브 코딩의 한계 극복",
+      "연출을 통한 전달 과정",
+      "대상 유저 QA와 기획 판단",
+      "스토리 맵의 공통 설계",
+      "결론"
+    ]
+  },
+  "unmodified_slide_pixel_comparison": [
+    1,
+    3,
+    5,
+    6,
+    8,
+    9,
+    11,
+    12,
+    13,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    23,
+    24,
+    26,
+    27,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    36,
+    37
+  ],
+  "files": [
+    {
+      "file": "20261202_정승운_11시59분_프로젝트경험_Ver18.pptx",
+      "bytes": 28834841,
+      "sha256": "6b6505aa5bbed5471b6e66c0bb32cb99cdc7a4c85ce4b7add337d6419482e50a"
+    },
+    {
+      "file": "20261202_정승운_11시59분_프로젝트경험_Ver18.pdf",
+      "bytes": 8181802,
+      "sha256": "ef8a78f4fe23ebffae669173f179a1ee5893d5be12eab6b7f2702881779846fa"
+    },
+    {
+      "file": "20261202_정승운_11시59분_프로젝트경험_Ver18.md",
+      "bytes": 14802,
+      "sha256": "82fe6a708f304265398564b21c9a01b95769c706f16f211659110f239cb5e490"
+    }
+  ]
+}
